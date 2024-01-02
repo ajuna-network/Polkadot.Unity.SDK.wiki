@@ -18,11 +18,14 @@
   - [Demo Explorer](wiki/Demo-Explorer)
   - [Demo Wallet](wiki/Demo-Wallet)
   - [Demo Game](wiki/Demo-Game)
-- [Troubleshooting](Troubleshooting)
-- [Support and Contact](Support-and-Contact)
 
 ## Additional Information
 - [Poll or Subscribe](Poll-or-Subscribe)
+
+## Support, Help & Bug Report
+- [Support and Contact](Support-and-Contact)
+- [Troubleshooting](Troubleshooting)
+- [Report a bug](Report-a-bug)
 
 ## Contribute
 - [How to Contribute](wiki/Contribute)
