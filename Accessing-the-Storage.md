@@ -10,9 +10,24 @@ The appropriate access within Unity and the Polkadot SDK for Unity, using the `S
 
 Looks in Unity like this.
 
-![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/dd5e18ec-162a-48c6-8b1b-50e8ef7624be)
+```csharp
+        /// <summary>
+        /// Get account info.
+        /// </summary>
+        /// <returns></returns>
+        private async Task<AccountInfo> GetAccountInfoAsync()
+        {
+            var client = (PolkadotExt.SubstrateClientExt)_client;
 
-`AccountInfo accountInfo = await client.SystemStorage.Account(accountId32, CancellationToken.None);`
+            var address = "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY";
+
+            AccountId32 accountId32 = new AccountId32();
+            accountId32.Create(Utils.GetPublicKeyFrom(address));
+
+            AccountInfo accountInfo = await client.SystemStorage.Account(accountId32, CancellationToken.None);
+
+            return accountInfo;
+        }
 
 
 
