@@ -5,7 +5,7 @@
 ## [Introduction](Introduction)
 ## [About the SDK](About-the-SDK)
 ## [Why Use the SDK](Why-Polkadot-SDK-for-Unity)
-## [Getting Started](Getting-Started)
+[Getting Started](Getting-Started)
 - [Setting up the Environment](wiki/Setting-up-the-Environment)
 - [Checking Dependencies](wiki/Checking-Dependencies)
 - [Accessing the Storage](wiki/Accessing-the-Storage)
