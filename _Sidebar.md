@@ -3,7 +3,7 @@
 ## Contents
 - [Home](wiki/Home)
 - [Introduction](wiki/Introduction)
-- [About the SDK](wiki/Short-About)
+- [About the SDK](/wiki/Short-About)
 - [Why Use the SDK](wiki/Why-Polkadot-SDK-for-Unity)
 - [Getting Started](wiki/Getting-Started)
 - [Dependencies](wiki/Dependencies)
