@@ -2,17 +2,17 @@
 
 ## Contents
 - [Home](Home)
-- [Introduction](wiki/Introduction)
-- [About the SDK](wiki/About-the-SDK)
-- [Why Use the SDK](wiki/Why-Polkadot-SDK-for-Unity)
-- [Getting Started](wiki/Getting-Started)
-- [Dependencies](wiki/Dependencies)
-- [Feature Overview](wiki/Feature-Overview)
-- [Script Reference](wiki/Script-Reference)
-- [Demo Projects](wiki/Demo-Projects)
-- [Troubleshooting](wiki/Troubleshooting)
-- [Support and Contact](wiki/Support-and-Contact)
-- [Additional Information](wiki/Additional-Information)
+- [Introduction](Introduction)
+- [About the SDK](About-the-SDK)
+- [Why Use the SDK](Why-Polkadot-SDK-for-Unity)
+- [Getting Started](Getting-Started)
+- [Dependencies](Dependencies)
+- [Feature Overview](Feature-Overview)
+- [Script Reference](Script-Reference)
+- [Demo Projects](Demo-Projects)
+- [Troubleshooting](Troubleshooting)
+- [Support and Contact](Support-and-Contact)
+- [Additional Information](Additional-Information)
 
 ## Contribute
 - [How to Contribute](wiki/Contribute)
