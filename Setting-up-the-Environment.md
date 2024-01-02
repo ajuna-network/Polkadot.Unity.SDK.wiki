@@ -22,7 +22,7 @@ The SDK contains the following core folders
   - **Demo Game**, Presents a fully on-chain multiplayer game, offering a foundation for further development.
   - **Scripts**, Generic scripts that are used in the demo projects.
 
-## Update the SDK in your project
+## Update the SDK
  - coming soon
 
 
