@@ -14,10 +14,10 @@
 - [Dependencies](Dependencies)
 - [Feature Overview](Feature-Overview)
 - [Script Reference](Script-Reference)
-- [Demo Projects](wiki/Demo-Projects)
-  - [Demo Explorer](wiki/Demo-Explorer)
-  - [Demo Wallet](wiki/Demo-Wallet)
-  - [Demo Game](wiki/Demo-Game)
+- [Demo Projects](Demo-Projects)
+  - [Demo Explorer](Demo-Explorer)
+  - [Demo Wallet](Demo-Wallet)
+  - [Demo Game](Demo-Game)
 
 ## Additional Information
 - [Poll or Subscribe](Poll-or-Subscribe)
