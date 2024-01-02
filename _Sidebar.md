@@ -1,7 +1,7 @@
 # Polkadot SDK for Unity Wiki
 
 ## Contents
-- [Home](wiki/Home)
+- [Home](Home)
 - [Introduction](wiki/Introduction)
 - [About the SDK](wiki/About-the-SDK)
 - [Why Use the SDK](wiki/Why-Polkadot-SDK-for-Unity)
