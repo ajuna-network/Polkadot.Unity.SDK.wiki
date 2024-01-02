@@ -1,6 +1,6 @@
 # Get ready to build
 
-To begin using the Polkadot SDK for Unity:
+To begin using the Polkadot SDK for Unity
 
 ## Download the SDK
  - Visit the official repository or asset store. [TODO ASSET LINK](https://assetstore.unity.com/packages/decentralization/infrastructure/polkadot-sdk-for-unity-273535)
