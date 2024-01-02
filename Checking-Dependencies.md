@@ -16,5 +16,5 @@ Adds wallet functionalities, including encrypted JSON file management. More deta
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/302acc25-b384-495f-97d3-d5fd9bbc2d20)   
 Simplifies blockchain access, integrating game logic and consolidating data into single objects.  
   
-Please check the Additional Informations 
+Please check the Additional Information section for further information about dependency-related topics.
 
