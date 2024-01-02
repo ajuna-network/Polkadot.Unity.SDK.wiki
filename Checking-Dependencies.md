@@ -24,8 +24,4 @@ Adds wallet creation functionalities, including encrypted JSON file export/impor
   
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/302acc25-b384-495f-97d3-d5fd9bbc2d20)
 
-***
-
 Simplify blockchain function access and integrate game logic. They combine fragmented blockchain data into single objects, easing development efforts.
-
-These dependencies are critical for successful integration and operation of the Polkadot SDK within Unity projects.
