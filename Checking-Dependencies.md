@@ -1,4 +1,4 @@
-To use the Polkadot SDK for Unity effectively, ensure these dependencies are in place:
+To use the Polkadot SDK for Unity effectively, ensure these dependencies are in place.
 
 ## Substrate .NET API  
   
