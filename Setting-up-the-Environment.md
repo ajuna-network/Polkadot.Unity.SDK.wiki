@@ -3,8 +3,8 @@
 To begin using the Polkadot SDK for Unity:
 
 1. **Download the SDK**:
-   - Visit the official repository or asset store.
-   - Download the latest version of the Polkadot SDK for Unity.
+   - Visit the official repository or asset store. [TODO ASSET LINK](https://assetstore.unity.com/packages/decentralization/infrastructure/polkadot-sdk-for-unity-273535)
+   - Download the latest version of the **Polkadot SDK for Unity**.
 
 2. **Importing into Unity**:
    - Open your Unity project.
