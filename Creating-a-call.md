@@ -1,17 +1,10 @@
-Setting up a call like a transaction is a little bit different as it doesn't return a result immediately, as of the asynchronous nature and the need to have a block taking up the transaction, therefore it returns a subscription, which gives access to the transaction state and the result according to the blockchain.
+Creating a transaction call in Unity using the Polkadot SDK involves handling asynchronous transactions and monitoring their state. Unlike immediate results, calls return a subscription to track transaction status and results.
 
-Similar to what you would do by using the Polkadot.JS developer UI.
-
-- Accessing the pallet `balance.transferKeepAlive` with the destination `MultiAddress`, and a value as `Compact<U128>`
-
+For instance, executing a balance.transferKeepAlive call with a MultiAddress destination and a Compact<U128> value is similar to using Polkadot.JS developer UI.
 
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/6e762d51-a9bc-40da-b3c5-401eaf12bbdc)
-   
-The appropriate access within Unity and the Polkadot SDK for Unity, using the `Substrate.Polkadot.NET.NetApiExt`.
-   
-![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/4c833357-ea63-4a1d-9bf3-0c828aed99ea)
-
-Looks in Unity like this.
+     
+The process in Unity, with Substrate.Polkadot.NET.NetApiExt, involves setting up the call parameters and initiating the transfer. The response is managed through a subscription, allowing for real-time tracking of the transaction within the blockchain.
 
 ```csharp
         /// <summary>
