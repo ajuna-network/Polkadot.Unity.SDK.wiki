@@ -1,4 +1,4 @@
-# Setting up the Environment for Polkadot SDK for Unity
+# Get ready to build
 
 To begin using the Polkadot SDK for Unity:
 
