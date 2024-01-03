@@ -14,6 +14,5 @@ This SDK represents a significant advancement in blockchain technology integrati
 
 **Example Screenshot** _The Big Ballz of Bajun_ (Mobile Web3 Colelctive Game)  
 
-![bigballz](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/358145a3-db2c-42c9-9e49-951d980b53a4)
-![bigballz2](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/ca9f835d-d2d4-4e4b-ae56-5426dab9eb43)
+![bigballz](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/358145a3-db2c-42c9-9e49-951d980b53a4) ![bigballz2](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/ca9f835d-d2d4-4e4b-ae56-5426dab9eb43)
 
