@@ -6,7 +6,7 @@ We are thrilled that you are interested in contributing to the Polkadot Unity SD
 
 ### Reporting Bugs or Issues
 1. **Check Existing Issues:** Before creating a new issue, please check if it has already been reported.
-2. **Create a New Issue:** If your issue is new, use the [GitHub Issues page](link-to-issues-page) to report it. Please provide as much detail as possible to help us understand and address the issue effectively.
+2. **Create a New Issue:** If your issue is new, use the [GitHub Issues page](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/issues) to report it. Please provide as much detail as possible to help us understand and address the issue effectively.
 
 ### Feature Requests
 1. **Search for Existing Requests:** Look for similar proposals before submitting a new one.
