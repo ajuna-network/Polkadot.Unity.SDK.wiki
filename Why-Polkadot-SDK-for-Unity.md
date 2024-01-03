@@ -1,5 +1,3 @@
-## Why Polkadot SDK for Unity
-
 The Polkadot SDK for Unity extends beyond the capabilities of a typical wallet wrapper, offering a more comprehensive and versatile approach to blockchain integration within Unity. 
 
 **Advantages Over Wallet Wrappers**:
