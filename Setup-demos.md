@@ -45,5 +45,4 @@ For the Demo Game, you have a couple of options to set up the necessary environm
 - The Docker method provides a convenient and fast way to set up the required environment for the Demo Game, making it ideal for quick testing and demonstrations.
 
 ## Support
-If you encounter any issues or have questions regarding the setup process, please refer to the [Support and Contact](link-to-support-page) section. For additional help or to share your experience with other users, visit the [Community Forums](link-to-forums).
-
+If you encounter any issues or have questions regarding the setup process, please refer to the [Support and Contact](Support-and-Contact) section.
