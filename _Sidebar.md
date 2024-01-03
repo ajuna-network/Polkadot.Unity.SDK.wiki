@@ -16,6 +16,7 @@
 - [Feature Overview](Feature-Overview)
 - [Script Reference](Script-Reference)
 - [Demo Projects](Demo-Projects)
+  - [Setup Demos](Setup-demos)
   - [Demo Explorer](Demo-Explorer)
   - [Demo Wallet](Demo-Wallet)
   - [Demo Game](Demo-Game)
