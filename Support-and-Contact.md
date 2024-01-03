@@ -1,5 +1,3 @@
-# Support and Contact
-
 ## Getting Help with Polkadot Unity SDK
 
 We are committed to providing support for the Polkadot Unity SDK and ensuring that your experience is as smooth as possible. For any technical issues, inquiries, or suggestions, please follow our support process outlined below.
