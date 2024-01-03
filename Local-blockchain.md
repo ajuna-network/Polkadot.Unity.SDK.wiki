@@ -1,7 +1,3 @@
-Certainly! Focusing specifically on setting up the local blockchain and directing users to the relevant Substrate documentation for both the blockchain setup and the required installations is a clear and efficient approach. Here's how you might structure this part of the "Local Blockchain" page:
-
----
-
 ## Setting Up Your Local Blockchain
 
 To effectively utilize the Polkadot SDK for Unity, setting up a local blockchain is crucial. This section will guide you through the process of establishing a local blockchain environment, which is essential for testing and development purposes.
