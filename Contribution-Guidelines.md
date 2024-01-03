@@ -13,7 +13,7 @@ We are thrilled that you are interested in contributing to the Polkadot Unity SD
 2. **Submit Your Request:** Use the GitHub Issues page to submit your feature request. Include a clear description and the potential benefits of your proposed feature.
 
 ### Submitting Code Changes
-1. **Fork the Repository:** Start by forking the [Polkadot Unity SDK repository](repository-link) on GitHub.
+1. **Fork the Repository:** Start by forking the [Polkadot Unity SDK repository](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/fork) on GitHub.
 2. **Create a Branch:** Make your changes in a new branch in your fork.
 3. **Code Guidelines:** Ensure your code adheres to the existing coding style and standards.
 4. **Testing:** Test your changes thoroughly to ensure they work as expected and do not introduce new bugs.
