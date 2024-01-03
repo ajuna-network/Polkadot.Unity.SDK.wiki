@@ -26,7 +26,7 @@ Keep an eye on the GitHub repository for updates, releases, and responses to you
 
 ### Contacting the Team
 
-For non-technical inquiries or specific questions about collaboration, partnerships, or other matters, you can reach us at [email@example.com](mailto:admin@substrategaming.org). Please note that this email is not for technical support issues.
+For non-technical inquiries or specific questions about collaboration, partnerships, or other matters, you can reach us at [Team](mailto:admin@substrategaming.org). Please note that this email is not for technical support issues.
 
 ## Your Contribution to the Community
 
