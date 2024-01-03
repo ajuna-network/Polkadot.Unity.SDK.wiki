@@ -12,7 +12,7 @@ The Polkadot SDK for Unity extends beyond the capabilities of a typical wallet w
 
 This SDK represents a significant advancement in blockchain technology integration, enabling developers to explore new dimensions in gaming and application development.
 
-**Example Screenshot** _The Big Ballz of Bajun_ (Mobile Web3 Colelctive Game)  
+**Example Screenshot** _The Big Ballz of Bajun_
 
 |     |     |
 | --- | --- |
