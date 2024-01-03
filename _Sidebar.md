@@ -19,13 +19,18 @@
   - [Demo Wallet](Demo-Wallet)
   - [Demo Game](Demo-Game)
 
-## Additional Information
+#### Advanced Topics
 - [Poll or Subscribe](Poll-or-Subscribe)
 
-## Support, Help & Bug Report
+#### Support, Help & Bug Report
 - [Support and Contact](Support-and-Contact)
 - [Troubleshooting](Troubleshooting)
 - [Report a bug](Report-a-bug)
 
-## Contribute
-- [How to Contribute](wiki/Contribute)
+#### Contribute
+- [How to Contribute](Contribute)
+- [Contribution Guidelines](Contribution-Guidelines)
+
+#### Additional Information
+- [Version History/Changelog](Changelog)
+- [License](License)
