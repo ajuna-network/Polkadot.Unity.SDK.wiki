@@ -12,7 +12,7 @@
   - [Accessing the Storage](Accessing-the-Storage)
   - [Creating a call](Creating-a-call)
   - [Events and MainThread](Events-and-Main-thread)
-- [Dependencies](Dependencies)
+- [Extension, Wrapper & Dependencies](Extension,-Wrapper-&-Dependencies)
 - [Feature Overview](Feature-Overview)
 - [Script Reference](Script-Reference)
 - [Demo Projects](Demo-Projects)
