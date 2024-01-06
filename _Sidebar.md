@@ -23,6 +23,7 @@
   - [Demo Game](Demo-Game)
 
 #### Advanced Topics
+- [Generate Extension](Generate-Extension)
 - [Poll or Subscribe](Poll-or-Subscribe)
 
 #### Support, Help & Contribution
