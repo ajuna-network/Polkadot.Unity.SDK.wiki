@@ -14,7 +14,7 @@ Building upon the Substrate .NET API, the Polkadot SDK for Unity offers enhanced
 
 The [Substrate .NET AP](https://github.com/SubstrateGaming/Substrate.NET.API) serves as the foundational framework for interfacing with Substrate blockchain nodes. It facilitates essential blockchain-specific integrations and conversions, such as JSON RPC access, SCALE-encoding, and type conversions from Rust to C#. Additionally, it includes cryptographic algorithms necessary for payload signatures and other blockchain operations, thereby streamlining node communication.
 
-Key functionalities of the Substrate .NET API include:
+Key features
 
 - **SubstrateClient**: A client communicates with RPC nodes, allowing users to query blockchain data, submit extrinsic, and listen to network events.
 - **Base Substrate Types**: It supports the necessary base Substrate/Rust types, ensuring accurate data representation and operations, including SCALE encoding and decoding.
@@ -32,7 +32,7 @@ The Substrate .NET Extension is a dynamically generated wrapper that serves as a
 
 The Substrate.NetApi includes basic Rust types but lacks blockchain-specific structures. These structures are automatically generated from the blockchain's metadata in the extension. This ensures that the extension offers precisely calibrated access to the specific chain for which it was generated.
 
-Key functionalities of the Substrate .NET Extension include:
+Key features
 
 - **SubstrateClientExt**: An extended offering of access to each blockchain pallet, and its specific storage, calls, constants, and errors.
 - **Substrate Types**: It supports all necessary Substrate/Rust types, that are used and exposed in the blockchain pallets.
@@ -57,7 +57,7 @@ For further insides in Wrapper and Integration patterns, see [Extension, Wrapper
 
 The [Substrate .NET Wallet](https://github.com/SubstrateGaming/Substrate.NET.Wallet) is a comprehensive wallet functionality package for Substrate-based nodes, designed to integrate with various .NET standards including NETStandard 2.0, NETStandard 2.1, and NET6.0. The wallet provides a robust set of features for account management, cryptographic operations, and secure storage.
 
-Key features of the Substrate .NET Wallet include:
+Key features
 
 - **Keyring Creation**: Establish a new keyring with default or specified ss58 address formats.
 - **Mnemonic Phrase Generation**: Securely generate new mnemonic phrases with varying word counts for new accounts.
@@ -66,4 +66,7 @@ Key features of the Substrate .NET Wallet include:
 - **Wallet Import**: Import wallets from JSON files and unlock them using associated passwords.
 - **Signing and Verification**: Use accounts to sign messages and verify signatures, ensuring authenticity and integrity.
 
-The wallet's versatility across different .NET standards makes it a suitable choice for developers looking to implement secure and reliable wallet functionalities in their Substrate-based blockchain applications. With its active GitHub repository, users can track issues, contributions, and updates, ensuring they are working with the latest and most secure version of the wallet.
+Namespace
+-  `Substrate.NET.Wallet`
+
+---
