@@ -17,7 +17,7 @@ The [Substrate .NET AP](https://github.com/SubstrateGaming/Substrate.NET.API) se
 Key functionalities of the Substrate .NET API include:
 
 - **SubstrateClient**: A client communicates with RPC nodes, allowing users to query blockchain data, submit extrinsic, and listen to network events.
-- **Substrate Types**: It supports all necessary Substrate/Rust types, ensuring accurate data representation and operations, including SCALE encoding and decoding.
+- **Base Substrate Types**: It supports the necessary base Substrate/Rust types, ensuring accurate data representation and operations, including SCALE encoding and decoding.
 
 Namespace
 -  Substrate.NetApi
@@ -30,7 +30,20 @@ Your description of the Substrate .NET Extension is clear in explaining its purp
 
 The Substrate .NET Extension is a dynamically generated wrapper that serves as an integration artifact. It provides streamlined access to storage, calls, constants, events, and errors for a specific blockchain. Given that each Substrate blockchain can have a unique set of core modules and custom-developed pallets, the access needs for each blockchain vary. The blockchain exposes metadata that is utilized by the [Substrate .NET Toolchain](https://github.com/SubstrateGaming/Substrate.NET.Toolchain) to generate multiple artifacts, including this extension as well as specific REST Services and Clients tailored to the blockchain.
 
-The Substrate.NetApi includes basic Rust types but lacks blockchain-specific structures. In the extension, these structures are automatically generated from the blockchain's metadata. This ensures that the extension offers precisely calibrated access to the specific chain for which it was generated.
+The Substrate.NetApi includes basic Rust types but lacks blockchain-specific structures. These structures are automatically generated from the blockchain's metadata in the extension. This ensures that the extension offers precisely calibrated access to the specific chain for which it was generated.
+
+Key functionalities of the Substrate .NET Extension include:
+
+- **SubstrateClientExt**: An extended offering of access to each blockchain pallet, and its specific storage, calls, constants, and errors.
+- **Substrate Types**: It supports all necessary Substrate/Rust types, that are used and exposed in the blockchain pallets.
+
+Namespace
+-  Substrate.Hexalem.NET.NetApiExt.Generated
+
+Structure
+- Model, including a folder for each pallet, including the specific pallet enumeration call, error, and event, and also the necessary types. As an example the pallet_balances
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/07834e76-2fbd-4419-b5fb-0bae4de0bc02)
+
+
 
 For further insides in Wrapper and Integration patterns, see [Extension, Wrapper & Dependencies](Extension,-Wrapper-&-Dependencies)
-
