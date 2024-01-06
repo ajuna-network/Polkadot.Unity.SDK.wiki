@@ -11,12 +11,24 @@ Building upon the Substrate .NET API, the Polkadot SDK for Unity offers enhanced
 ## Components Description
 
 ### Substrate .NET API
-Github: [Link](https://github.com/SubstrateGaming/Substrate.NET.API)
-The Substrate .NET API serves as the foundational framework for interfacing with Substrate blockchain nodes. It facilitates essential blockchain-specific integrations and conversions, such as JSON RPC access, SCALE-encoding, and type conversions from Rust to C#. Additionally, it includes cryptographic algorithms necessary for payload signatures and other blockchain operations, thereby streamlining node communication.
+
+The [Substrate .NET AP](https://github.com/SubstrateGaming/Substrate.NET.API) serves as the foundational framework for interfacing with Substrate blockchain nodes. It facilitates essential blockchain-specific integrations and conversions, such as JSON RPC access, SCALE-encoding, and type conversions from Rust to C#. Additionally, it includes cryptographic algorithms necessary for payload signatures and other blockchain operations, thereby streamlining node communication.
 
 Key functionalities of the Substrate .NET API include:
 
 - **SubstrateClient**: A client communicates with RPC nodes, allowing users to query blockchain data, submit extrinsic, and listen to network events.
 - **Substrate Types**: It supports all necessary Substrate/Rust types, ensuring accurate data representation and operations, including SCALE encoding and decoding.
 
+Namespace
+-  Substrate.NetApi
+
+Your description of the Substrate .NET Extension is clear in explaining its purpose and functionality. However, there are a few grammatical tweaks and clarifications that could be made to enhance the description. Here's a revised version:
+
+---
+
 ### Substrate .NET Extension
+
+The Substrate .NET Extension is a dynamically generated wrapper that serves as an integration artifact. It provides streamlined access to storage, calls, constants, events, and errors for a specific blockchain. Given that each Substrate blockchain can have a unique set of core modules and custom-developed pallets, the access needs for each blockchain vary. The blockchain exposes metadata that is utilized by the [Substrate .NET Toolchain](https://github.com/SubstrateGaming/Substrate.NET.Toolchain) to generate multiple artifacts, including this extension as well as specific REST Services and Clients tailored to the blockchain.
+
+The Substrate.NetApi includes basic Rust types but lacks blockchain-specific structures. In the extension, these structures are automatically generated from the blockchain's metadata. This ensures that the extension offers precisely calibrated access to the specific chain for which it was generated.
+
