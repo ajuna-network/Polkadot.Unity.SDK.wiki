@@ -38,11 +38,16 @@ Key functionalities of the Substrate .NET Extension include:
 - **Substrate Types**: It supports all necessary Substrate/Rust types, that are used and exposed in the blockchain pallets.
 
 Namespace
--  Substrate.Hexalem.NET.NetApiExt.Generated
+-  Substrate.<xyz>.NET.NetApiExt.Generated (xyz = specific blockchain, Polkadot, Kusama, ...)
 
 Structure
-- Model, including a folder for each pallet, including the specific pallet enumeration call, error, and event, and also the necessary types. As an example the pallet_balances
+- **Model**
+  - each pallet/module, includes the specific pallet enumerations call, error, and event, and the necessary types.
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/07834e76-2fbd-4419-b5fb-0bae4de0bc02)
+- **Storage**
+  - each exposed pallet, includes storage & call wrappers, and access to constants, and errors
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/f66d2f49-d303-4bc6-a12d-2c4f5c1e7fe4)
+- **Types** contain generic types used, by the pallets
 
 
 
