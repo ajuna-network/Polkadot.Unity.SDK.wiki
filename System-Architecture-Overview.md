@@ -20,7 +20,7 @@ Key functionalities of the Substrate .NET API include:
 - **Base Substrate Types**: It supports the necessary base Substrate/Rust types, ensuring accurate data representation and operations, including SCALE encoding and decoding.
 
 Namespace
--  Substrate.NetApi
+-  `Substrate.NetApi`
 
 Your description of the Substrate .NET Extension is clear in explaining its purpose and functionality. However, there are a few grammatical tweaks and clarifications that could be made to enhance the description. Here's a revised version:
 
@@ -38,7 +38,7 @@ Key functionalities of the Substrate .NET Extension include:
 - **Substrate Types**: It supports all necessary Substrate/Rust types, that are used and exposed in the blockchain pallets.
 
 Namespace
--  Substrate.<xyz>.NET.NetApiExt.Generated (xyz = specific blockchain, Polkadot, Kusama, ...)
+-  `Substrate.<xyz>.NET.NetApiExt.Generated` (xyz = specific blockchain, Polkadot, Kusama, ...)
 
 Structure
 - **Model**
@@ -49,6 +49,21 @@ Structure
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/f66d2f49-d303-4bc6-a12d-2c4f5c1e7fe4)
 - **Types** contain generic types used, by the pallets
 
-
-
 For further insides in Wrapper and Integration patterns, see [Extension, Wrapper & Dependencies](Extension,-Wrapper-&-Dependencies)
+
+---
+
+### Substrate .NET Wallet
+
+The [Substrate .NET Wallet](https://github.com/SubstrateGaming/Substrate.NET.Wallet) is a comprehensive wallet functionality package for Substrate-based nodes, designed to integrate with various .NET standards including NETStandard 2.0, NETStandard 2.1, and NET6.0. The wallet provides a robust set of features for account management, cryptographic operations, and secure storage.
+
+Key features of the Substrate .NET Wallet include:
+
+- **Keyring Creation**: Establish a new keyring with default or specified ss58 address formats.
+- **Mnemonic Phrase Generation**: Securely generate new mnemonic phrases with varying word counts for new accounts.
+- **Account Import**: Import existing accounts using mnemonic phrases, unlocking all features for transaction signing.
+- **Account Export**: Export accounts to secure files with password protection for storage or transfer.
+- **Wallet Import**: Import wallets from JSON files and unlock them using associated passwords.
+- **Signing and Verification**: Use accounts to sign messages and verify signatures, ensuring authenticity and integrity.
+
+The wallet's versatility across different .NET standards makes it a suitable choice for developers looking to implement secure and reliable wallet functionalities in their Substrate-based blockchain applications. With its active GitHub repository, users can track issues, contributions, and updates, ensuring they are working with the latest and most secure version of the wallet.
