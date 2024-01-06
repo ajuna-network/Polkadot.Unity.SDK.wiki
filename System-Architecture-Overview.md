@@ -32,3 +32,5 @@ The Substrate .NET Extension is a dynamically generated wrapper that serves as a
 
 The Substrate.NetApi includes basic Rust types but lacks blockchain-specific structures. In the extension, these structures are automatically generated from the blockchain's metadata. This ensures that the extension offers precisely calibrated access to the specific chain for which it was generated.
 
+For further insides in Wrapper and Integration patterns, see 
+
