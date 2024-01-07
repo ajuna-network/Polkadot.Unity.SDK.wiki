@@ -29,7 +29,7 @@ To create your Extension library, which builds upon the Substrate .NET API, you 
 ```sh
 dotnet new install Substrate.DotNet.Template
 ```
-Create a directory called Substrate.MyNode.NET (`mkdir Substrate.MyNode.NET`) then change into this directory (c`d Substrate.MyNode.NET`) and execute the commands. (Make sure to change to the version of the template you previously installed)
+Create a directory called Substrate.MyNode.NET (`mkdir Substrate.MyNode.NET`) then change into this directory (c`d Substrate.MyNode.NET`) and execute the commands. (Make sure to change to the version of the template you previously installed) For not local blockchain make sure to replace `ws://127.0.0.1:9944` with the secure web socket node URL.
 
 ```sh
 dotnet new sln
@@ -44,8 +44,15 @@ dotnet new substrate \
    --allow-scripts yes
 ```
 
+
 This should look similar to this ...
 
 [![Generate Extension](http://img.youtube.com/vi/t4u99ttPous/0.jpg)](http://www.youtube.com/watch?v=t4u99ttPous)
 
 ## 3. Integrate the Extension
+
+As a result of the generation you will have now a c# solution including your extension, and additional services like a REST-Services and a REST-Client, the DLLs are builder as part of the toolchain execution and can be found under the following directory `..\Substrate.MyNode.NET\Substrate.MyNode.NET.NetApiExt\bin\Release` you can choose between NET6.0, NETStandard2.0, and NETStandard2.1, we suggest you always choose the highest NETStandard that you Unity version is using. Please verify this on the Unity page [.NET profile support](https://docs.unity3d.com/2022.3/Documentation/Manual/dotnetProfileSupport.html).
+
+Copy the `Substrate.MyNode.NET.NetApiExt.dll` into the Unity Asset/Plugins folder and you are ready to go!
+
+## 4. Create a connection to the blockchain
