@@ -7,6 +7,7 @@
 - [Why Use the SDK](Why-Polkadot-SDK-for-Unity)
 - [Architecture](System-Architecture-Overview)
 - [Getting Started](Getting-Started)
+  - [First Steps](First-Steps)
   - [Setup Environment](Environment)
   - [Local Blockchain](Local-blockchain)
   - [Checking Dependencies](Checking-Dependencies)
