@@ -2,7 +2,9 @@ As a basic first step, you should define what the is the scope of your environme
 
 Different targets will need the use of different targets. Find your target https://polkadot.js.org/apps/
 
-## Polkadot Ecosystem Blockchain(s)
+## Example Targets
+
+### Polkadot Ecosystem Blockchain(s)
 There are currently close to **~50 Blockchains** under the **Relaychain Polkadot**, and each has an individual set of pallets/modules to interact with, in the following table, some are pointed out as examples in the following table.
 
 | Network          | Category   | Example RPC Endpoint                                  | Example Link                                                                                                  |
@@ -17,7 +19,7 @@ There are currently close to **~50 Blockchains** under the **Relaychain Polkadot
 | ... | Parachain | `wss://...`          | [via ...](https://polkadot.js.org/apps/?rpc=.../explorer)
 | Zeitgeist | Parachain | `wss://zeitgeist-rpc.dwellir.com`          | [via via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fzeitgeist-rpc.dwellir.com#/explorer)
 
-## Kusama Ecosystem Blockchain(s)
+### Kusama Ecosystem Blockchain(s)
 There are currently close to **~46 Blockchains** under the **Relaychain Kusama**, and each has an individual set of pallets/modules to interact with, in the following table, some are pointed out as examples in the following table.
 
 | Network          | Category   | Example RPC Endpoint                                  | Example Link                                                                                                  |
@@ -30,3 +32,27 @@ There are currently close to **~46 Blockchains** under the **Relaychain Kusama**
 | Bajun Network    | Parachain | `wss://bajun.api.onfinality.io/public-ws`          | [via OnFinality](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fbajun.api.onfinality.io%2Fpublic-ws#/explorer)
 | ... | Parachain | `wss://...`          | [via ...](https://polkadot.js.org/apps/?rpc=.../explorer)
 | Turing Network  | Parachain | `wss://turing-rpc.dwellir.com`          | [via via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fturing-rpc.dwellir.com#/explorer)
+
+### Other Targets, beyond Polkadot & Kusama
+
+The Polkadot SDK for Unity provides access to a wide range of substrate-based blockchains beyond the Polkadot Ecosystem, which consists of all Parachains running under the Releychains Polkadot & Kusama. All those networks are accessible and integrated with this SDK, facilitating a broad spectrum of development possibilities.
+
+#### Networks Referenced in Polkadot.js
+Several blockchains are listed in Polkadot.js and can be easily accessed using the Polkadot SDK for Unity. Some notable examples include:
+
+- [Aleph Zero](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Faleph-zero-rpc.dwellir.com#/explorer)
+- [Bittensor](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fentrypoint-finney.opentensor.ai%3A443#/explorer)
+- [Vara](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Frpc.vara.network#/explorer)
+- ... and many more
+
+#### Networks Not Referenced in Polkadot.js
+Additionally, there are other networks not listed in Polkadot.js but are still compatible with the Polkadot SDK for Unity. A key example of such a network is:
+
+- [Enjin](https://console.enjin.io/#/explorer)
+- ... and many more  
+
+All these networks, whether listed in Polkadot.js or not, are fully integrated with the Polkadot SDK for Unity, opening up a diverse range of development opportunities for users.
+
+---
+
+### Local Targets
