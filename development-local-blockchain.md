@@ -56,3 +56,29 @@ As a result of the generation you will have now a c# solution including your ext
 Copy the `Substrate.MyNode.NET.NetApiExt.dll` into the Unity Asset/Plugins folder and you are ready to go!
 
 ## 4. Connect to the local blockchain
+
+```csharp
+using Substrate.MyNode.NET.NetApiExt.Generated;
+using Substrate.NetApi.Model.Extrinsics;
+using System;
+using System.Threading.Tasks;
+
+namespace MyNode
+{
+    internal class Program
+    {
+        static async Task Main(string[] args)
+        {
+
+            var client = new SubstrateClientExt(new Uri("ws://127.0.0.1:9944"), ChargeTransactionPayment.Default());
+
+            await client.ConnectAsync();
+
+            Console.WriteLine($"Client is connected? {client.IsConnected}");
+
+            await client.CloseAsync();
+        }
+
+    }
+}
+```
