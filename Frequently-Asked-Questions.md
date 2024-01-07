@@ -4,7 +4,7 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 ## General Questions
 
 ### Q1: What is Polkadot SDK for Unity?
-**A:** Polkadot SDK for Unity is an integration for all substrate-based blockchains into Unity.
+**A:** Polkadot SDK for Unity is the integration for all [substrate-based blockchains](https://substrate.io/ecosystem/) into [Unity](https://unity.com/).
 
 ### Q2: Who is Polkadot SDK for Unity intended for?
 **A:** This SDK targets, everyone starting from a curious game dev, who wants to explore web3, and ending, at ecosystem blockchains, who want to create a dApp with Unity for their ecosystem.
@@ -12,13 +12,18 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 ### Q3: How can I contribute to Polkadot SDK for Unity?
 **A:** Please follow the [contribution guidelines](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Contribution-Guidelines).
 
+## Getting started
+
+### Q1: How do I start integration with the Substrate networks using the Polkadot SDK for Unity?
+**A:** The first steps of the integration, will involve the decision, on what you are targeting in your application. It's suggested to follow the [first st page](First-Page). 
+
 ## Technical Questions
 
 ### Q1: What are the system requirements for Polkadot SDK for Unity?
 **A:** To be defined. For now, there are no limiting requirements, except to have either an internet connection or a locally running substrate blockchain.
 
 ### Q2: How do I install Polkadot SDK for Unity?
-**A:** The official Polkadot SDK for Unity, is available as a verified solution in the Unity Asset Store, Link.
+**A:** The official Polkadot SDK for Unity is a verified solution in the Unity Asset Store, Link.
 
 ### Q3: I'm encountering [a common issue] when using [Your Project Name]. What can I do?
 **A:** [Provide a solution or a workaround for a common issue that users encounter.]
