@@ -31,7 +31,7 @@ The first steps of the integration will involve the decision, on the target of y
 The SDK provides, not only functionalities like balance, and transfer, instead it also allows you to access and execute all exposed functionalities from the substrate blockchain, without any restrictions. 
 
 ### Why aren't there wrappers for transactions and balances, like in other ecosystem SDKs?
-Every substrate-based blockchain provides different functionalities, even though they might use the same pallets/modules, they can be at a different version, which also implies different transaction parameters or storage access keys. Therefore accessing a substrate-based chain starts with generating the necessary extension first, or using a provided extension, like Polkadot, Kusama, or Hexalem.
+Every substrate-based blockchain provides different functionalities, even though they might use the same pallets/modules, they can be at a different version, which also implies different transaction parameters or storage access keys, see more details in [accessing multiple blockchains](First-Steps#access-a-multiple-production-blockchains). Therefore accessing a substrate-based chain starts with generating the necessary extension first, or using a provided extension, like Polkadot, Kusama, or Hexalem.
 
 ### Where can I see all the information on the classes and methods exposed in the SDK?
 The exposed classes and methods are all seen and documented in the Extension library of the specific blockchain, for Polkadot that is the `Substrate.Polkadot.NET.NetApiExt`, for Kusama it is the `Substrate.Kusama.NET.NetApiExt`, and for Hexalem it is the `Substrate.Hexalem.NET.NetApiExt`. If you generate your Extension, then it will be the `Substrate.xyz.NET.NetApiExt`.
