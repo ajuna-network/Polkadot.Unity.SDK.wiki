@@ -1,0 +1,1 @@
+The Demo Explorer provides access to multiple Blockchains, including Polkadot, Kusama, and a running local blockchain.
