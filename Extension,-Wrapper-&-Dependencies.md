@@ -169,8 +169,40 @@ replacing the referenced extension with your specific blockchain extension and t
 
 To create your Wrapper for your specific blockchain best is to copy the Hexalem integration/wrapper or another wrapper, and adapt it to the new namespace of your extension `Substrate.xyz.NET.NetApiExt` and start from there.
 
-As an example, that facilitates the storage access
+### Custom storage wrapping
 
+Taking up the example which was previously explained in detail, which is the Account
+
+```csharp  
+        public async Task<AccountInfoSharp> GetAccountAsync(Account key, CancellationToken token)
+        {
+            if (!IsConnected)
+            {
+                Log.Warning("Currently not connected to the network!");
+                return null;
+            }
+
+            if (key == null || key.Value == null)
+            {
+                Log.Warning("No account reference given as key!");
+                return null;
+            }
+
+            // generated extension access SystemStorage Account.
+            // returning the substrate-wrapped c# type AccountInfo
+            var result = await SubstrateClient.SystemStorage.Account(key.ToAccountId32(), token);
+            if (result == null)
+            {
+                return null;
+            }
+
+            // transforming into the native C# type representation of the AccountInfo
+            // including the nested type AccountData.
+            return new AccountInfoSharp(result);
+        }
+```
+
+### Custom call wrapping
 As an example, you can create a `TransferKeepAliveAsync` call wrapping, that facilitates the substrate-wrapped types to c# native types, `BigInteger` instead of `BaseCom<U128>`.
 
 ```csharp        
