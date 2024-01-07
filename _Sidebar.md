@@ -21,6 +21,7 @@
   - [Demo Explorer](Demo-Explorer)
   - [Demo Wallet](Demo-Wallet)
   - [Demo Game](Demo-Game)
+- [FAQ](Frequently-Asked-Questions)
 
 #### Advanced Topics
 - [Generate Extension](Generate-Extension)
