@@ -6,7 +6,7 @@ Building upon the Substrate .NET API, the Polkadot SDK for Unity offers enhanced
 
 ## Architecture Diagram
 
-![Architecture](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/7a739d9c-95d4-4e46-aa04-7c4fb5c9c5fb)
+![Polkadot NET SDK Architecture](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/a1000535-e00e-49e4-9f6b-fd18d7f38984)
 
 ## Components Description
 
