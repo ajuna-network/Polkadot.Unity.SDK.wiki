@@ -82,3 +82,90 @@ namespace MyNode
     }
 }
 ```
+
+### 5. Access RPC Modules, Extension Storage & Execute Transactions
+
+```csharp
+using Schnorrkel.Keys;
+using Serilog;
+using StreamJsonRpc;
+using Substrate.MyNode.NET.NetApiExt.Generated;
+using Substrate.MyNode.NET.NetApiExt.Generated.Model.sp_core.crypto;
+using Substrate.MyNode.NET.NetApiExt.Generated.Model.sp_runtime.multiaddress;
+using Substrate.MyNode.NET.NetApiExt.Generated.Storage;
+using Substrate.NetApi;
+using Substrate.NetApi.Model.Extrinsics;
+using Substrate.NetApi.Model.Rpc;
+using Substrate.NetApi.Model.Types;
+using Substrate.NetApi.Model.Types.Base;
+using Substrate.NetApi.Model.Types.Primitive;
+using System;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace MyNode
+{
+    internal class Program
+    {
+        public static MiniSecret MiniSecretAlice => new MiniSecret(Utils.HexToByteArray("0xe5be9a5092b81bca64be81d212e7f2f9eba183bb7a90954f7b76361f6edb5c0a"), ExpandMode.Ed25519);
+        public static Account Alice => Account.Build(KeyType.Sr25519, MiniSecretAlice.ExpandToSecret().ToBytes(), MiniSecretAlice.GetPair().Public.Key);
+
+        static async Task Main(string[] args)
+        {
+
+            var yourAccount = Alice; // local blockchain use alice account
+
+            var client = new SubstrateClientExt(new Uri("ws://127.0.0.1:9944"), ChargeTransactionPayment.Default());
+
+            // connect to substrate node
+            await client.ConnectAsync();
+
+            // leave if we can't connect
+            if (!client.IsConnected)
+            {
+                Console.WriteLine($"Couldn't connect to local host.");
+                return;
+            }
+
+            // ... do something with the client
+
+            // direct rpc call module chain
+            var blockHash = await client.Chain.GetBlockHashAsync();
+
+            // direct rpc call module system
+            var name = await client.System.NameAsync();
+
+            // extension storage rpc call
+            var blocknumber = await client.SystemStorage.Number(CancellationToken.None);
+
+            // extension extrinsic rpc call
+            EnumMultiAddress address = new EnumMultiAddress();
+            var account = new AccountId32();
+            account.Create(Utils.GetPublicKeyFrom("5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty"));
+            address.Create(MultiAddress.Id, account);
+            var amount = new BaseCom<U128>(1000000000000);
+            var extrinsicMethod = BalancesCalls.TransferKeepAlive(address, amount);
+
+            string subscription = null;
+            try
+            {
+                subscription = await client.Author.SubmitAndWatchExtrinsicAsync(ActionExtrinsicUpdate, extrinsicMethod, yourAccount, ChargeTransactionPayment.Default(), 64, CancellationToken.None);
+                Console.WriteLine($"BalancesCalls.TransferKeepAlive: {subscription}");
+            }
+            catch (RemoteInvocationException e)
+            {
+                Log.Error("RemoteInvocationException: {0}", e.Message);
+            }
+
+
+            // disconnect from substrate node
+            await client.CloseAsync();
+        }
+
+        private static void ActionExtrinsicUpdate(string subscription, ExtrinsicStatus status)
+        {
+            // call back for extrinsic update
+        }
+    }
+}
+```
