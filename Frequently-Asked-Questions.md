@@ -5,66 +5,66 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 
 ## General Questions
 
-### Q1: What is Polkadot SDK for Unity?
-**A:** Polkadot SDK for Unity is the integration for all [substrate-based blockchains](https://substrate.io/ecosystem/) into [Unity](https://unity.com/).
+### What is Polkadot SDK for Unity?
+Polkadot SDK for Unity is the integration for all [substrate-based blockchains](https://substrate.io/ecosystem/) into [Unity](https://unity.com/).
 
-### Q2: Who is Polkadot SDK for Unity intended for?
-**A:** This SDK targets, everyone starting from a curious game dev, who wants to explore web3, and ending, at ecosystem blockchains, who want to create a dApp with Unity for their ecosystem.
+### Who is Polkadot SDK for Unity intended for?
+This SDK targets, everyone starting from a curious game dev, who wants to explore web3, and ending, at ecosystem blockchains, who want to create a dApp with Unity for their ecosystem.
 
-### Q3: How can I contribute to Polkadot SDK for Unity?
-**A:** Please follow the [contribution guidelines](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Contribution-Guidelines).
+### How can I contribute to Polkadot SDK for Unity?
+Please follow the [contribution guidelines](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Contribution-Guidelines).
 
 ---
 
 ## Getting started
 
-### Q1: How do I start integrating with substrate networks using the Polkadot SDK for Unity?
-**A:** The first steps of the integration, will involve the decision, on the target of your application. It's suggested to follow the [first page](First-Page). 
+### How do I start integrating with substrate networks using the Polkadot SDK for Unity?
+The first steps of the integration will involve the decision, on the target of your application. It's suggested to follow the [first page](First-Page). 
 
-### Q2: What functionality does the SDK provide for balance, transfers, and transactions?
-**A:** The SDK provides, not only functionalities like balance, and transfer, instead it also allows you to access and execute all exposed functionalities from the substrate blockchain, without any restrictions. 
+### What functionality does the SDK provide for balance, transfers, and transactions?
+The SDK provides, not only functionalities like balance, and transfer, instead it also allows you to access and execute all exposed functionalities from the substrate blockchain, without any restrictions. 
 
-### Q3: Why aren't there wrappers for transactions and balances, like in other ecosystem SDKs?
-**A:** Every substrate-based blockchain provides different functionalities, even though they might use the same pallets/modules, they can be at a different version, which also implies different transaction parameters or storage access keys. Therefore accessing a substrate-based chain starts with generating the necessary extension first, or using a provided extension, like Polkadot, Kusama, or Hexalem.
+### Why aren't there wrappers for transactions and balances, like in other ecosystem SDKs?
+Every substrate-based blockchain provides different functionalities, even though they might use the same pallets/modules, they can be at a different version, which also implies different transaction parameters or storage access keys. Therefore accessing a substrate-based chain starts with generating the necessary extension first, or using a provided extension, like Polkadot, Kusama, or Hexalem.
 
-### Q4: Where can I see all the information on the classes and methods exposed in the SDK?
-**A:** The exposed classes and methods, are all seen and documented in the Extension library of the specific blockchain, for Polkadot that is the `Substrate.Polkadot.NET.NetApiExt`, for Kusama it is the `Substrate.Kusama.NET.NetApiExt`, and for Hexalem it is the `Substrate.Hexalem.NET.NetApiExt`. If you generate your Extension, then it will be the `Substrate.xyz.NET.NetApiExt`.
+### Where can I see all the information on the classes and methods exposed in the SDK?
+The exposed classes and methods, are all seen and documented in the Extension library of the specific blockchain, for Polkadot that is the `Substrate.Polkadot.NET.NetApiExt`, for Kusama it is the `Substrate.Kusama.NET.NetApiExt`, and for Hexalem it is the `Substrate.Hexalem.NET.NetApiExt`. If you generate your Extension, then it will be the `Substrate.xyz.NET.NetApiExt`.
 
 ---
 
 ## Technical Questions
 
-### Q1: What are the system requirements for Polkadot SDK for Unity?
-**A:** To be defined. For now, there are no limiting requirements, except to have either an internet connection or a locally running substrate blockchain.
+### What are the system requirements for Polkadot SDK for Unity?
+To be defined. For now, there are no limiting requirements, except to have either an internet connection or a locally running substrate blockchain.
 
-### Q2: How do I install Polkadot SDK for Unity?
-**A:** The official Polkadot SDK for Unity is a verified solution in the Unity Asset Store, Link.
+### How do I install Polkadot SDK for Unity?
+The official Polkadot SDK for Unity is a verified solution in the Unity Asset Store, Link.
 
-### Q3: I'm encountering [a common issue] when using [Your Project Name]. What can I do?
-**A:** [Provide a solution or a workaround for a common issue that users encounter.]
+### I'm encountering [a common issue] when using [Your Project Name]. What can I do?
+[Provide a solution or a workaround for a common issue that users encounter.]
 
 ---
 
 ## Troubleshooting
 
-### Q1: [Your Project Name] isn’t working as expected. Where can I find help?
-**A:** [Direct users to where they can find help, such as community forums, a support email, or an issue tracker.]
+### [Your Project Name] isn’t working as expected. Where can I find help?
+[Direct users to where they can find help, such as community forums, a support email, or an issue tracker.]
 
-### Q2: How do I report a bug or suggest a feature?
-**A:** [Explain the process for reporting bugs or suggesting features, possibly with a link to the issue tracker or a contact form.]
+### How do I report a bug or suggest a feature?
+[Explain the process for reporting bugs or suggesting features, possibly with a link to the issue tracker or a contact form.]
 
-### Q3: Where can I find the documentation for [Your Project Name]?
-**A:** [Provide a link or directions to where the documentation can be found.]
+### Where can I find the documentation for [Your Project Name]?
+[Provide a link or directions to where the documentation can be found.]
 
 ---
 
 ## Additional Information
 
-### Q1: Where can I stay updated about [Your Project Name]'s developments?
-**A:** [Mention any newsletters, social media channels, or community forums where updates are regularly posted.]
+### Where can I stay updated about [Your Project Name]'s developments?
+[Mention any newsletters, social media channels, or community forums where updates are regularly posted.]
 
-### Q2: Are there any community guidelines for [Your Project Name]?
-**A:** [Link to the community guidelines or briefly describe them here.]
+### Are there any community guidelines for [Your Project Name]?
+[Link to the community guidelines or briefly describe them here.]
 
 ---
 
