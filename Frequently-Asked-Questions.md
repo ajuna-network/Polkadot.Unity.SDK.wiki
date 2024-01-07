@@ -14,8 +14,8 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 
 ## Getting started
 
-### Q1: How do I start integration with the Substrate networks using the Polkadot SDK for Unity?
-**A:** The first steps of the integration, will involve the decision, on what you are targeting in your application. It's suggested to follow the [first page](First-Page). 
+### Q1: How do I start integrating with substrate networks using the Polkadot SDK for Unity?
+**A:** The first steps of the integration, will involve the decision, on the target of your application. It's suggested to follow the [first page](First-Page). 
 
 ## Technical Questions
 
