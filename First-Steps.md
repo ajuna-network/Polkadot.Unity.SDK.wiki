@@ -1,6 +1,6 @@
 As a basic first step, you should define what the is the scope of your environment and the targeted blockchain(s) of your dApp.
 
-Different targets will need the use of different targets. Find your target at https://polkadot.js.org/apps/, for more information about the targets, check out the [example targets](First-Steps/_edit#example-targets).
+Different targets will need the use of different targets. Find your target at https://polkadot.js.org/apps/, for more information about the targets, check out the [example targets](First-Steps#example-targets).
 
 ## Example Targets
 
