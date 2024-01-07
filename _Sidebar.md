@@ -22,6 +22,7 @@
   - [Demo Explorer](Demo-Explorer)
   - [Demo Wallet](Demo-Wallet)
   - [Demo Game](Demo-Game)
+    [Hexalem Local Docker](Demo-Game-Docker)
 - [FAQ](Frequently-Asked-Questions)
 
 #### Advanced Topics
