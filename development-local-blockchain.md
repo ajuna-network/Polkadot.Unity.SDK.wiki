@@ -47,3 +47,7 @@ dotnet new substrate \
 This should look similar to this ...
 
 ![astarNET](https://user-images.githubusercontent.com/17710198/228181453-b0cb6e15-8681-4cbe-b330-b265ecf00847.gif)
+
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/t4u99ttPous/0.jpg)](http://www.youtube.com/watch?v=t4u99ttPous)
+
