@@ -1,6 +1,8 @@
 
 Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list of common questions and their answers to help you understand more about the project and resolve any issues you might encounter.
 
+---
+
 ## General Questions
 
 ### Q1: What is Polkadot SDK for Unity?
@@ -11,6 +13,8 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 
 ### Q3: How can I contribute to Polkadot SDK for Unity?
 **A:** Please follow the [contribution guidelines](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Contribution-Guidelines).
+
+---
 
 ## Getting started
 
@@ -26,6 +30,8 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 ### Q4: Where can I see all the information on the classes and methods exposed in the SDK?
 **A:** The exposed classes and methods, are all seen and documented in the Extension library of the specific blockchain, for Polkadot that is the `Substrate.Polkadot.NET.NetApiExt`, for Kusama it is the `Substrate.Kusama.NET.NetApiExt`, and for Hexalem it is the `Substrate.Hexalem.NET.NetApiExt`. If you generate your Extension, then it will be the `Substrate.xyz.NET.NetApiExt`.
 
+---
+
 ## Technical Questions
 
 ### Q1: What are the system requirements for Polkadot SDK for Unity?
@@ -37,6 +43,8 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 ### Q3: I'm encountering [a common issue] when using [Your Project Name]. What can I do?
 **A:** [Provide a solution or a workaround for a common issue that users encounter.]
 
+---
+
 ## Troubleshooting
 
 ### Q1: [Your Project Name] isn’t working as expected. Where can I find help?
@@ -47,6 +55,8 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 
 ### Q3: Where can I find the documentation for [Your Project Name]?
 **A:** [Provide a link or directions to where the documentation can be found.]
+
+---
 
 ## Additional Information
 
