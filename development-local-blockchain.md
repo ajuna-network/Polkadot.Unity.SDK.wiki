@@ -55,4 +55,4 @@ As a result of the generation you will have now a c# solution including your ext
 
 Copy the `Substrate.MyNode.NET.NetApiExt.dll` into the Unity Asset/Plugins folder and you are ready to go!
 
-## 4. Create a connection to the blockchain
+## 4. Connect to the local blockchain
