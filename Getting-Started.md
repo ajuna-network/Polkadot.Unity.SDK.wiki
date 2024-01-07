@@ -2,6 +2,8 @@
 
 This section provides a comprehensive guide to begin using the Polkadot SDK for Unity. It covers everything from setting up your environment to handling events and threading issues in Unity.
 
+For an initial start, it's recommended to follow the [first steps](First-Steps) page.
+
 ## Topics
 
 - **[Setting up the Environment](wiki/Setting-up-the-Environment)**  
