@@ -5,7 +5,7 @@ Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list 
 - [Getting started](Frequently-Asked-Questions#getting-started)
 - [Technical Questions](Frequently-Asked-Questions#technical-questions)
 - [Troubleshooting](Frequently-Asked-Questions#troubleshooting)
-- [Additional Information](Frequently-Asked-Questions#additional-information)
+- [Additional Information](Frequently-Asked-Questions#additional-informations)
 
 ---
 
