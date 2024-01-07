@@ -171,7 +171,7 @@ To create your Wrapper for your specific blockchain best is to copy the Hexalem 
 
 ### Custom storage wrapping
 
-Taking up the example which was previously explained in detail, which is the Account
+Taking up the example which was previously explained in detail, which is the Account, we take the Account, and transform it into the required `AccountId32` the substrate-wrapped C# type, to access `SystemStorage.Account`.
 
 ```csharp  
         public async Task<AccountInfoSharp> GetAccountAsync(Account key, CancellationToken token)
