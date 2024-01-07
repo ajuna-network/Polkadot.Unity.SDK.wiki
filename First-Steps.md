@@ -2,6 +2,55 @@ As a basic first step, you should define what the is the scope of your environme
 
 Different targets will need the use of different targets. Find your target at https://polkadot.js.org/apps/, for more information about the targets, check out the [example targets](First-Steps#example-targets).
 
+## Access a single Production Blockchain
+
+If you want to access a blockchain that is already up and running and accessible through a (secure) web socket, you can [generate the Extension](Generate-Extension) and start accessing the functionalities. The Extensions for Polkadot and Kusama, are provided in the Polkadot SDK for Unity, allowing you to access and start developing right away, by using the provided libraries.
+
+- Assembly `Substrate.Polkadot.NET.NetApiExt` (Substrate.Polkadot.NET.NetApiExt.dll)
+- Assembly `Substrate.Kusama.NET.NetApiExt` (Substrate.Kusama.NET.NetApiExt.dll)
+
+## Access a multiple Production Blockchains
+
+Accessing multiple blockchains in a single project can be challenging, since there is currently no generic wrapper, to access basic functionalities, like transfer balances, or accessing account information. This is due to the nature of the individual blockchains, defining on their own which version of a pallet they run. As an example, a Parachain can run a very old version of the frame system account pallet, leading to a different structure of AccountInfo, and with C# being a typed language, we do face here a challenge. Of course, there are solutions, and workarounds that allow to use of multiple blockchains in a single project, for example, please check out the [Explorer Demo](Demo-Explorer) project.
+
+Example:
+- old version of [Account](system.account: FrameSystemAccountInfo)
+```
+{
+  nonce: 0
+  consumers: 0
+  providers: 0
+  sufficients: 0
+  data: {
+    free: 0
+    reserved: 0
+    miscFrozen: 0
+    feeFrozen: 0
+  }
+}
+```
+- new version of [Account](system.account: FrameSystemAccountInfo)
+```
+{
+  nonce: 0
+  consumers: 1
+  providers: 1
+  sufficients: 0
+  data: {
+    free: 1,817,782,297,000,000
+    reserved: 2,613,650,000,000
+    frozen: 0
+    flags: 170,141,183,460,469,231,731,687,303,715,884,105,728
+  }
+}
+```
+
+## Access a local blockchain or self-hosted blockchain
+
+To explore and access a local blockchain, you can either test the provided example around the game Hexalem, which provides a docker image facilitating the execution of a local blockchain and can be used to play Hexalem, see [demo game docker](Demo-Game-Docker) and use Assembly `Substrate.Hexalem.NET.NetApiExt` (Substrate.Hexalem.NET.NetApiExt.dll).
+
+To create a development environment from scratch, to be used to start developing your pallet, and its integration into Unity, follow the guide for a full development environment on a [local blockchain](development-local-blockchain).
+
 ## Example Targets
 
 ### Polkadot Ecosystem Blockchain(s)
