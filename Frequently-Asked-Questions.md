@@ -1,6 +1,12 @@
 
 Welcome to the FAQ page for Polkadot SDK for Unity. Here, we've compiled a list of common questions and their answers to help you understand more about the project and resolve any issues you might encounter.
 
+- [General Questions](Frequently-Asked-Questions#general-questions)
+- [Getting started](Frequently-Asked-Questions#getting-started)
+- [Technical Questions](Frequently-Asked-Questions#technical-questions)
+- [Troubleshooting](Frequently-Asked-Questions#troubleshooting)
+- [Additional Information](Frequently-Asked-Questions#additional-information)
+
 ---
 
 ## General Questions
@@ -28,7 +34,7 @@ The SDK provides, not only functionalities like balance, and transfer, instead i
 Every substrate-based blockchain provides different functionalities, even though they might use the same pallets/modules, they can be at a different version, which also implies different transaction parameters or storage access keys. Therefore accessing a substrate-based chain starts with generating the necessary extension first, or using a provided extension, like Polkadot, Kusama, or Hexalem.
 
 ### Where can I see all the information on the classes and methods exposed in the SDK?
-The exposed classes and methods, are all seen and documented in the Extension library of the specific blockchain, for Polkadot that is the `Substrate.Polkadot.NET.NetApiExt`, for Kusama it is the `Substrate.Kusama.NET.NetApiExt`, and for Hexalem it is the `Substrate.Hexalem.NET.NetApiExt`. If you generate your Extension, then it will be the `Substrate.xyz.NET.NetApiExt`.
+The exposed classes and methods are all seen and documented in the Extension library of the specific blockchain, for Polkadot that is the `Substrate.Polkadot.NET.NetApiExt`, for Kusama it is the `Substrate.Kusama.NET.NetApiExt`, and for Hexalem it is the `Substrate.Hexalem.NET.NetApiExt`. If you generate your Extension, then it will be the `Substrate.xyz.NET.NetApiExt`.
 
 ---
 
