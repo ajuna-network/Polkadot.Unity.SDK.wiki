@@ -3,14 +3,30 @@ As a basic first step, you should define what the is the scope of your environme
 Different targets will need the use of different targets. Find your target https://polkadot.js.org/apps/
 
 ## Polkadot Ecosystem Blockchain(s)
+There are currently close to **~50 Blockchains** under the **Relaychain Polkadot**, and each has an individual set of pallets/modules to interact with, in the following table, some are pointed out as examples in the following table.
 
 | Network          | Category   | Example RPC Endpoint                                  | Example Link                                                                                                  |
 |------------------|------------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
 | Polkadot         | Relay Chain| `wss://1rpc.io/dot`                                   | [via Automata 1RPC](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2F1rpc.io%2Fdot#/explorer)                    |
 | AssetHub         | System Parachain | `wss://statemint-rpc.dwellir.com`                     | [via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fstatemint-rpc.dwellir.com#/explorer)             |
 | BridgeHub        | System Parachain | `wss://polkadot-bridge-hub-rpc.dwellir.com`           | [via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fpolkadot-bridge-hub-rpc.dwellir.com#/explorer)   |
-| Collectives      | System Parachain | `wss://polkadot-collectives-rpc.dwellir.com`          | [via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fpolkadot-col
-
-
+| Collectives      | System Parachain | `wss://polkadot-collectives-rpc.dwellir.com`          | [via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fpolkadot-collectives-rpc.dwellir.com#/explorer)
+| Acala | Parachain | `wss://polkadot-collectives-rpc.dwellir.com`          | [via LuckyFriday](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Frpc-acala.luckyfriday.io#/explorer)
+| Ajuna Network | Parachain | `wss://ajuna.api.onfinality.io/public-ws`          | [via OnFinality](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fajuna.api.onfinality.io%2Fpublic-ws#/explorer)
+| Astar | Parachain | `wss://astar.public.curie.radiumblock.co/ws`          | [via RadiumBlock](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fastar.public.curie.radiumblock.co%2Fws#/explorer)
+| ... | Parachain | `wss://...`          | [via ...](https://polkadot.js.org/apps/?rpc=.../explorer)
+| Zeitgeist | Parachain | `wss://zeitgeist-rpc.dwellir.com`          | [via via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fzeitgeist-rpc.dwellir.com#/explorer)
 
 ## Kusama Ecosystem Blockchain(s)
+There are currently close to **~46 Blockchains** under the **Relaychain Kusama**, and each has an individual set of pallets/modules to interact with, in the following table, some are pointed out as examples in the following table.
+
+| Network          | Category   | Example RPC Endpoint                                  | Example Link                                                                                                  |
+|------------------|------------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| Kusama           | Relay Chain| `wss://ksm-rpc.stakeworld.io`                                   | [via Stakeworld](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fksm-rpc.stakeworld.io#/explorer)                    |
+| AssetHub Kusama  | System Parachain | `wss://kusama-asset-hub-rpc.polkadot.io`                     | [via Parity](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fkusama-asset-hub-rpc.polkadot.io#/explorer)             |
+| BridgeHub Kusama | System Parachain | `wss://sys.ibp.network/bridgehub-kusama`           | [via IBP-GeoDNS1](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fsys.ibp.network%2Fbridgehub-kusama#/explorer)   |
+| Encointer Network| System Parachain | `wss://kusama.api.encointer.org`          | [via Encointer Association](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fkusama.api.encointer.org#/explorer)
+| Acurast Canary   | Parachain | `wss://acurast-canarynet-ws.prod.gke.papers.tech`          | [via Acurast](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Facurast-canarynet-ws.prod.gke.papers.tech#/explorer)
+| Bajun Network    | Parachain | `wss://bajun.api.onfinality.io/public-ws`          | [via OnFinality](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fbajun.api.onfinality.io%2Fpublic-ws#/explorer)
+| ... | Parachain | `wss://...`          | [via ...](https://polkadot.js.org/apps/?rpc=.../explorer)
+| Turing Network  | Parachain | `wss://turing-rpc.dwellir.com`          | [via via Dwellir](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fturing-rpc.dwellir.com#/explorer)
