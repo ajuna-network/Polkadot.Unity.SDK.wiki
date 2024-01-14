@@ -108,3 +108,8 @@ All these networks, whether listed in Polkadot.js or not, are fully integrated w
 The local target of a running node is by default `ws://127.0.0.1:9944`. The connection is exposed, in the logs on the node startup.
 
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/06ba6f26-fd7d-41ef-9549-da3badd069aa)
+
+You can also connect through [Polkadot.JS](https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/explorer) to test and execute reference calls.
+
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/31004142-6179-456c-928a-dde01782a59c)
+
