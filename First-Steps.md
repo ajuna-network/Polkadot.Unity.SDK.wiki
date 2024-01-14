@@ -104,4 +104,7 @@ All these networks, whether listed in Polkadot.js or not, are fully integrated w
 
 ---
 
-### Local Targets
+### Local Target
+The local target of a running node is by default `ws://127.0.0.1:9944`. The connection is exposed, in the logs on the node startup.
+
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/06ba6f26-fd7d-41ef-9549-da3badd069aa)
