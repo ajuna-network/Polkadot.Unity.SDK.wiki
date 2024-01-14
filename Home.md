@@ -12,7 +12,7 @@ The Polkadot SDK for Unity is more than just a wallet wrapper; it's a full-fledg
 
 ## Supported:
 - **OS**: Windows, Mac, Linux, Android, and iOS.
-- **Unity**: 2021.3+ / 2022.3+ / 2023.2+
+- **Unity**: `2021.3+`, `2022.3+`, `2023.2+`
 
 ## Getting Started
 Dive into the world of blockchain gaming and applications in Unity with our [Getting Started](Getting-Started) guide.
