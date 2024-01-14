@@ -108,13 +108,13 @@ All these networks, whether listed in Polkadot.js or not, are fully integrated w
 
 When running a node, the default local target is `ws://127.0.0.1:9944`. This WebSocket connection is exposed in the node's startup logs.
 
-*Example of Node Startup Log:*
-![Node Startup Log](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/06ba6f26-fd7d-41ef-9549-da3badd069aa)
+*Example of Node Startup Log:*   
+![Node Startup Log](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/06ba6f26-fd7d-41ef-9549-da3badd069aa)   
 *Note: This log shows the connection being established.*
 
 To test and execute reference calls, connect via [Polkadot.JS Interface](https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/explorer). This interface provides a user-friendly way to interact with the node.
 
-*Polkadot.JS Connection Interface:*
-![Polkadot.JS Interface](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/31004142-6179-456c-928a-dde01782a59c)
+*Polkadot.JS Connection Interface:*   
+![Polkadot.JS Interface](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/31004142-6179-456c-928a-dde01782a59c)   
 *Note: The interface allows for comprehensive node interactions.*
 
