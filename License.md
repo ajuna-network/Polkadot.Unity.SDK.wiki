@@ -43,7 +43,7 @@ For more detailed information about the MIT License, you can visit the [MIT Lice
 
 # Third-Party Notices for Polkadot SDK for Unity
 
-This file provides licensing information about third-party software components used in [Your Asset Name]. You are responsible for ensuring that you comply with these licenses. The licenses for these components are compatible with the Unity Asset Store End User License Agreement (EULA).
+This file provides licensing information about third-party software components used in Polkadot SDK for Unity. You are responsible for ensuring that you comply with these licenses. The licenses for these components are compatible with the Unity Asset Store End User License Agreement (EULA).
 
 ## Component Licenses
 
@@ -241,3 +241,7 @@ Below is a list of third-party components included in this asset. For detailed l
 ## Additional Notes
 
 This notice does not necessarily represent a complete list of all licenses applicable to the third-party software included in Polkadot SDK for Unity. It is the responsibility of the user to ensure compliance with all relevant licenses.
+
+## Contact
+
+For any questions or concerns regarding licensing, please [contact us](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Support-and-Contact).
