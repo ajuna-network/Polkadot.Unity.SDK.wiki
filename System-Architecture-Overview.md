@@ -12,7 +12,7 @@ Building upon the Substrate .NET API, the Polkadot SDK for Unity offers enhanced
 
 ### Substrate .NET API
 
-The [Substrate .NET AP](https://github.com/SubstrateGaming/Substrate.NET.API) serves as the foundational framework for interfacing with Substrate blockchain nodes. It facilitates essential blockchain-specific integrations and conversions, such as JSON RPC access, SCALE-encoding, and type conversions from Rust to C#. Additionally, it includes cryptographic algorithms necessary for payload signatures and other blockchain operations, thereby streamlining node communication.
+The [Substrate .NET API](https://github.com/SubstrateGaming/Substrate.NET.API) serves as the foundational framework for interfacing with Substrate blockchain nodes. It facilitates essential blockchain-specific integrations and conversions, such as JSON RPC access, SCALE-encoding, and type conversions from Rust to C#. Additionally, it includes cryptographic algorithms necessary for payload signatures and other blockchain operations, thereby streamlining node communication.
 
 Key features
 
@@ -21,8 +21,6 @@ Key features
 
 Namespace
 -  `Substrate.NetApi`
-
-Your description of the Substrate .NET Extension is clear in explaining its purpose and functionality. However, there are a few grammatical tweaks and clarifications that could be made to enhance the description. Here's a revised version:
 
 ---
 
