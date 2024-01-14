@@ -24,10 +24,10 @@ Simplifies blockchain access, integrating game logic and consolidating data into
 
 ### How to get them
 
-To add the core libraries of Substrate .NET API in the Debug or Release folder add the following part to your `.csproj` file.
+To add the core libraries of `Substrate .NET API` in the Debug or Release folder add the following part to your `.csproj` file.
 
 ```csharp
-	<!--Set this to true if you want to generate all necessary/dependent DLLs in order to use them in Unity Project for example-->
+	<!--Set this to true if you want to generate all necessary/dependent DLLs to use them in Unity Project for example-->
 	<PropertyGroup>
 		<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
 	</PropertyGroup>
@@ -37,5 +37,5 @@ This will copy all dependencies to your local folder.
 
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/dded3179-ed50-496e-95e1-6f249100835f)
 
-From there you can simple drag & Drop them into your Plugins folder in Unity.
+From there you can simply drag & Drop them into your Plugins folder in Unity.
 
