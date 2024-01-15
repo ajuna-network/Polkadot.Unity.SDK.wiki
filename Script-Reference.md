@@ -17,7 +17,7 @@ Facilitates thread-safe execution of tasks on Unity's main thread, essential for
 - `LogManager.cs`  
 The LogManager serves as the initializer for the Serilog logging system within a Unity environment. Its primary role is to configure and set up Serilog upon the start of the Unity application, for more information see [Logger](Logging).
 - `UnityConsole.cs`    
-The UnityConsole contains two critical components for integrating Serilog with Unity's logging system: UnityConsoleSink and UnityConsoleSinkExtensions.
+The UnityConsole contains two critical components for integrating Serilog with Unity's logging system: `UnityConsoleSink` and `UnityConsoleSinkExtensions`.
 
 These guidelines are based on the **Polkadot SDK for Unity** team's approach, with openness to optimizations and suggestions.
 
