@@ -14,8 +14,10 @@ Handles file operations, particularly for wallet-related functionalities within 
 A generic implementation of the singleton pattern for MonoBehaviours, ensuring a single instance of a class.
 - `UnityMainThreadDispatcher.cs`  
 Facilitates thread-safe execution of tasks on Unity's main thread, essential for updating UI elements in response to external callbacks.
-- `LogManager.cs` & `UnityConsole.cs`
-Manages Logs from the API, to be logged in the Unity internal logger, for more information see [Logger](Logging).
+- `LogManager.cs`  
+The LogManager serves as the initializer for the Serilog logging system within a Unity environment. Its primary role is to configure and set up Serilog upon the start of the Unity application, for more information see [Logger](Logging).
+- `UnityConsole.cs`    
+The UnityConsole contains two critical components for integrating Serilog with Unity's logging system: UnityConsoleSink and UnityConsoleSinkExtensions.
 
 These guidelines are based on the **Polkadot SDK for Unity** team's approach, with openness to optimizations and suggestions.
 
