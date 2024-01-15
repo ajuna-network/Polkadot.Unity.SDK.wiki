@@ -29,6 +29,7 @@
 #### Advanced Topics
 - [Generate Extension](Generate-Extension)
 - [Poll or Subscribe](Poll-or-Subscribe)
+- [Logging API in Unity](Logging)
 
 #### Support, Help & Contribution
 - [Support and Contact](Support-and-Contact)
