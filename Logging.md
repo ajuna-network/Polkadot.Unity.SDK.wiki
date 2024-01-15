@@ -1,5 +1,5 @@
 ## Overview
-This guide explains how to integrate and use Serilog logging in Unity projects. Serilog is a powerful logging library that provides enhanced logging capabilities compared to Unity's default logging system. We have created a custom sink (`UnityConsoleSink`) to redirect Serilog logs to Unity's console.
+This guide explains how to integrate and use Serilog logging in Unity projects. The underlying Substrate .NET API uses Serilog as a powerful logging library that provides enhanced logging capabilities compared to Unity's default logging system. We have created a custom sink (`UnityConsoleSink`) to redirect Serilog logs to Unity's console.
 
 ## Setup
 1. **Add Serilog to Your Project**: Ensure that Serilog is added to your Unity project. You can do this via NuGet or by directly adding the Serilog DLLs.
