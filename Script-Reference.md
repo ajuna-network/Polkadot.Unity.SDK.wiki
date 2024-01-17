@@ -21,9 +21,7 @@ The UnityConsole contains two critical components for integrating Serilog with U
 
 These guidelines are based on the **Polkadot SDK for Unity** team's approach, with openness to optimizations and suggestions.
 
-## Substrate .NET API
-
-### SubstrateClient Class
+## SubstrateClient Class (Substrate .NET API)
 The `SubstrateClient` class is a core component of the Substrate.NET API, designed to facilitate interaction with the Substrate blockchain in a .NET environment. It provides comprehensive functionalities for connecting to Substrate nodes and managing blockchain data.
 
 ### Features
@@ -64,7 +62,7 @@ The Wallet class in the Substrate.NET Wallet library is designed for cryptocurre
 
 This class is essential for developers building applications requiring secure and efficient wallet management on Substrate-based blockchains. For more details, you can view the [Wallet](https://github.com/SubstrateGaming/Substrate.NET.Wallet/blob/master/Substrate.NET.Wallet/Wallet.cs).
 
-## Architectural Principles
+## General Architectural Principles
 
 When creating applications with the Polkadot SDK for Unity, it's beneficial to follow these general architectural principles:
 
