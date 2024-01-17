@@ -24,8 +24,6 @@ These guidelines are based on the **Polkadot SDK for Unity** team's approach, wi
 ### Substrate .NET API
 
 #### SubstrateClient Class
-The SubstrateClient class is a core component of the Substrate.NET API, designed to facilitate interaction with the Substrate blockchain in a .NET environment. It provides comprehensive functionalities for connecting to Substrate nodes and managing blockchain data.
-
 The `SubstrateClient` class is a core component of the Substrate.NET API, designed to facilitate interaction with the Substrate blockchain in a .NET environment. It provides comprehensive functionalities for connecting to Substrate nodes and managing blockchain data.
 
 #### Features
