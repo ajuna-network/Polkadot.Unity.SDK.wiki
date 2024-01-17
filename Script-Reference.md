@@ -25,7 +25,7 @@ These guidelines are based on the **Polkadot SDK for Unity** team's approach, wi
 
 The Polkadot SDK for Unity includes several crucial classes that serve as foundational elements for blockchain development. While detailed documentation can be found in their respective repositories, here's a brief overview of some key classes:
 
-- **SubstrateClient**: A central class for interacting with the Substrate blockchain, providing various functionalities like data handling and module access. [SubstrateClient Documentation](#).
+- **[SubstrateClient](Script-Reference#substrateclient-class-substrate-net-api)**: A central class for interacting with the Substrate blockchain, providing various functionalities like data handling and module access.
 
 - **Account**: Manages cryptographic keys and supports essential operations like signing and verifying messages, crucial for maintaining security in blockchain transactions. [Account Documentation](#).
 
