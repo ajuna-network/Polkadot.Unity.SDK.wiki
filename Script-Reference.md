@@ -48,6 +48,17 @@ There are several modules, each tailored for specific functionalities and expose
 
 These modules collectively enable comprehensive interaction with the Substrate blockchain through the .NET environment. For a detailed exploration, refer to the [Modules](https://github.com/SubstrateGaming/Substrate.NET.API/tree/master/Substrate.NetApi/Modules).
 
+## Account Class (Substrate.NET API)
+
+The `Account` class in the Substrate.NET API represents a fundamental element for handling blockchain accounts. It provides functionalities for creating and managing account keys and supports key types Ed25519 and Sr25519.
+
+### Key Features
+- **KeyType Management**: Handles different cryptographic key types, including Ed25519 and Sr25519.
+- **Signing and Verification**: Facilitates signing messages and verifying signatures, crucial for transaction security.
+- **Private and Public Key Management**: Manages account private and public keys.
+
+This class is pivotal for developers working on blockchain projects requiring secure key handling and signature verification. For a detailed code review and functionality, you can view the source directly on [GitHub](https://github.com).
+
 ## Wallet Class (Substrate.NET Wallet)
 
 The Wallet class in the Substrate.NET Wallet library is designed for cryptocurrency wallet management in Substrate-based blockchain environments. It focuses on security, usability, and flexible management of wallet data.
