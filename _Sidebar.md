@@ -30,6 +30,7 @@
 - [Generate Extension](Generate-Extension)
 - [Poll or Subscribe](Poll-or-Subscribe)
 - [Logging API in Unity](Logging)
+- [Stripping Levels](Stripping )
 
 #### Support, Help & Contribution
 - [Support and Contact](Support-and-Contact)
