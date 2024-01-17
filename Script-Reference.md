@@ -35,11 +35,11 @@ The `SubstrateClient` class is a core component of the Substrate.NET API, design
 - **Error Handling and Logging**: Robust error handling mechanisms and logging capabilities for troubleshooting and monitoring.
 
 ### Usage
-Primarily used by developers for building .NET applications that require interaction with Substrate-based blockchains. It's versatile for various blockchain operations, from querying blockchain data to handling transactions. For in-detail usage, please refer to the [Substrate .NET API WIki](https://github.com/SubstrateGaming/Substrate.NET.API/wiki/Docs) or take a look at the [unit tests](https://github.com/SubstrateGaming/Substrate.NET.API/tree/master/Substrate.NetApi.Test).
+Primarily used by developers for building .NET applications that require interaction with Substrate-based blockchains. It's versatile for various blockchain operations, from querying blockchain data to handling transactions. For in-detail usage, please refer to the [Substrate .NET API WIki](https://github.com/SubstrateGaming/Substrate.NET.API/wiki/Docs) or take a look at the [Unit Tests](https://github.com/SubstrateGaming/Substrate.NET.API/tree/master/Substrate.NetApi.Test).
 
 ### Modules
 
-The `SubstrateClient` class in the Substrate.NET API comprises several modules, each tailored for specific functionalities within the Substrate blockchain environment:
+There are several modules, each tailored for specific functionalities and exposed via JSON-RPC, within the Substrate blockchain environment:
 
 - **System**: Manages system-level interactions and queries, such as retrieving blockchain properties and system health.
 - **Chain**: Handles chain-related functionalities, including accessing block data and chain history.
@@ -48,7 +48,7 @@ The `SubstrateClient` class in the Substrate.NET API comprises several modules, 
 - **Author**: Likely used for authoring and submitting extrinsics (transactions).
 - **UnstableCalls**: This module might include experimental or less stable features, providing advanced functionalities for developers who need them.
 
-These modules collectively enable comprehensive interaction with the Substrate blockchain through the .NET environment. For a detailed exploration, refer to the [SubstrateClient.cs file on GitHub](https://raw.githubusercontent.com/SubstrateGaming/Substrate.NET.API/master/Substrate.NetApi/SubstrateClient.cs).
+These modules collectively enable comprehensive interaction with the Substrate blockchain through the .NET environment. For a detailed exploration, refer to the [Modules](https://github.com/SubstrateGaming/Substrate.NET.API/tree/master/Substrate.NetApi/Modules).
 
 ## Architectural Principles
 
