@@ -21,12 +21,12 @@ The UnityConsole contains two critical components for integrating Serilog with U
 
 These guidelines are based on the **Polkadot SDK for Unity** team's approach, with openness to optimizations and suggestions.
 
-### Substrate .NET API
+## Substrate .NET API
 
-#### SubstrateClient Class
+### SubstrateClient Class
 The `SubstrateClient` class is a core component of the Substrate.NET API, designed to facilitate interaction with the Substrate blockchain in a .NET environment. It provides comprehensive functionalities for connecting to Substrate nodes and managing blockchain data.
 
-#### Features
+### Features
 - **Blockchain Connection**: Methods for establishing and managing connections to Substrate nodes.
 - **Data Handling**: Capabilities to handle various blockchain-related data such as metadata, runtime versions, and genesis hash.
 - **Modules Access**: Access to blockchain modules like System, Chain, Payment, State, Author, and UnstableCalls.
@@ -34,8 +34,21 @@ The `SubstrateClient` class is a core component of the Substrate.NET API, design
 - **Asynchronous Operations**: Support for asynchronous methods enhancing performance and efficiency.
 - **Error Handling and Logging**: Robust error handling mechanisms and logging capabilities for troubleshooting and monitoring.
 
-#### Usage
+### Usage
 Primarily used by developers for building .NET applications that require interaction with Substrate-based blockchains. It's versatile for various blockchain operations, from querying blockchain data to handling transactions. For in-detail usage, please refer to the [Substrate .NET API WIki](https://github.com/SubstrateGaming/Substrate.NET.API/wiki/Docs) or take a look at the [unit tests](https://github.com/SubstrateGaming/Substrate.NET.API/tree/master/Substrate.NetApi.Test).
+
+### Modules
+
+The `SubstrateClient` class in the Substrate.NET API comprises several modules, each tailored for specific functionalities within the Substrate blockchain environment:
+
+- **System**: Manages system-level interactions and queries, such as retrieving blockchain properties and system health.
+- **Chain**: Handles chain-related functionalities, including accessing block data and chain history.
+- **Payment**: Focuses on payment-related operations, likely involving transaction fees and related queries.
+- **State**: Dedicated to managing and retrieving state information of the blockchain, such as storage data.
+- **Author**: Likely used for authoring and submitting extrinsics (transactions).
+- **UnstableCalls**: This module might include experimental or less stable features, providing advanced functionalities for developers who need them.
+
+These modules collectively enable comprehensive interaction with the Substrate blockchain through the .NET environment. For a detailed exploration, refer to the [SubstrateClient.cs file on GitHub](https://raw.githubusercontent.com/SubstrateGaming/Substrate.NET.API/master/Substrate.NetApi/SubstrateClient.cs).
 
 ## Architectural Principles
 
