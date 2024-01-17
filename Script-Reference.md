@@ -21,6 +21,24 @@ The UnityConsole contains two critical components for integrating Serilog with U
 
 These guidelines are based on the **Polkadot SDK for Unity** team's approach, with openness to optimizations and suggestions.
 
+### Substrate .NET API
+
+#### SubstrateClient Class
+The SubstrateClient class is a core component of the Substrate.NET API, designed to facilitate interaction with the Substrate blockchain in a .NET environment. It provides comprehensive functionalities for connecting to Substrate nodes and managing blockchain data.
+
+The `SubstrateClient` class is a core component of the Substrate.NET API, designed to facilitate interaction with the Substrate blockchain in a .NET environment. It provides comprehensive functionalities for connecting to Substrate nodes and managing blockchain data.
+
+#### Features
+- **Blockchain Connection**: Methods for establishing and managing connections to Substrate nodes.
+- **Data Handling**: Capabilities to handle various blockchain-related data such as metadata, runtime versions, and genesis hash.
+- **Modules Access**: Access to blockchain modules like System, Chain, Payment, State, Author, and UnstableCalls.
+- **Subscription and Storage**: Functions for subscribing to blockchain events and retrieving storage data.
+- **Asynchronous Operations**: Support for asynchronous methods enhancing performance and efficiency.
+- **Error Handling and Logging**: Robust error handling mechanisms and logging capabilities for troubleshooting and monitoring.
+
+#### Usage
+Primarily used by developers for building .NET applications that require interaction with Substrate-based blockchains. It's versatile for various blockchain operations, from querying blockchain data to handling transactions. For in-detail usage, please refer to the [Substrate .NET API WIki](https://github.com/SubstrateGaming/Substrate.NET.API/wiki/Docs) or take a look at the [unit tests](https://github.com/SubstrateGaming/Substrate.NET.API/tree/master/Substrate.NetApi.Test).
+
 ## Architectural Principles
 
 When creating applications with the Polkadot SDK for Unity, it's beneficial to follow these general architectural principles:
