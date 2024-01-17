@@ -25,11 +25,14 @@ These guidelines are based on the **Polkadot SDK for Unity** team's approach, wi
 
 The Polkadot SDK for Unity includes several crucial classes that serve as foundational elements for blockchain development. While detailed documentation can be found in their respective repositories, here's a brief overview of some key classes:
 
-- [SubstrateClient](Script-Reference#substrateclient-class-substrate-net-api) A central class for interacting with the Substrate blockchain, providing various functionalities like data handling and module access.
+- [SubstrateClient](Script-Reference#substrateclient-class-substrate-net-api)  
+A central class for interacting with the Substrate blockchain, providing various functionalities like data handling and module access.
 
-- [Account](Script-Reference#account-class-substratenet-api) Manages cryptographic keys and supports essential operations like signing and verifying messages, crucial for maintaining security in blockchain transactions.
+- [Account](Script-Reference#account-class-substratenet-api)  
+Manages cryptographic keys and supports essential operations like signing and verifying messages, crucial for maintaining security in blockchain transactions.
 
-- [Wallet]() Handles wallet management tasks, including encryption, unlocking/locking wallets, and managing wallet files.
+- [Wallet](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Script-Reference#wallet-class-substratenet-wallet)  
+Handles wallet management tasks, including encryption, unlocking/locking wallets, and managing wallet files.
 
 ## SubstrateClient Class (Substrate .NET API)
 The `SubstrateClient` class is a core component of the Substrate.NET API, designed to facilitate interaction with the Substrate blockchain in a .NET environment. It provides comprehensive functionalities for connecting to Substrate nodes and managing blockchain data.
