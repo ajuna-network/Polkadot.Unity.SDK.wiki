@@ -1,5 +1,3 @@
-# Demo Wallet Documentation
-
 ## Overview
 The Wallet Demo is designed to illustrate the onboarding process for new users. It includes steps for creating a new account, generating a private key, and understanding the underlying encryption. This demo aims to provide developers with a clear example of a user-friendly onboarding process, emphasizing the importance of user security and data recoverability.
 
