@@ -50,6 +50,20 @@ There are several modules, each tailored for specific functionalities and expose
 
 These modules collectively enable comprehensive interaction with the Substrate blockchain through the .NET environment. For a detailed exploration, refer to the [Modules](https://github.com/SubstrateGaming/Substrate.NET.API/tree/master/Substrate.NetApi/Modules).
 
+## Wallet Class (Substrate.NET Wallet)
+
+The Wallet class in the Substrate.NET Wallet library is designed for cryptocurrency wallet management in Substrate-based blockchain environments. It focuses on security, usability, and flexible management of wallet data.
+
+### Features
+- **Account Management**: Handles account addresses and keys.
+- **Encryption and Security**: Deals with encrypted wallet data, ensuring security.
+- **Wallet Unlocking/Locking**: Provides functionalities to lock and unlock wallets.
+- **Wallet File Management**: Manages wallet files, including creation and storage checks.
+- **Message Signing and Verification**: Offers capabilities to sign and verify messages, crucial for transaction security.
+- **Validation**: Includes methods to validate wallet names and passwords.
+
+This class is essential for developers building applications requiring secure and efficient wallet management on Substrate-based blockchains. For more details, you can view the [Wallet](https://github.com/SubstrateGaming/Substrate.NET.Wallet/blob/master/Substrate.NET.Wallet/Wallet.cs).
+
 ## Architectural Principles
 
 When creating applications with the Polkadot SDK for Unity, it's beneficial to follow these general architectural principles:
