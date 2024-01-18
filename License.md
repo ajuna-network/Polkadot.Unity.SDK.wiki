@@ -52,6 +52,7 @@ Below is a list of third-party components included in this asset. For detailed l
 For the Microsoft components in this project the MS-EULA is applied [Microsoft Software License Terms](http://go.microsoft.com/fwlink/?LinkId=329770). All
 other compoenents, are listed in the following list below.
 
+|                                                     |         |              |                                                                         |
  | Reference                                           | Version | License Type | License                                                                 | 
  | ------------------------------ Unity Asset Store -- | ------- | ------------ | ----------------------------------------------------------------------- | 
  | Blake2Core                                          | 1.0.0   | Apache-2.0   |                                                                         | 
@@ -93,6 +94,7 @@ other compoenents, are listed in the following list below.
  | System.Threading.Tasks.Dataflow                     | 7.0.0   | MIT          | [LINK](https://licenses.nuget.org/MIT)                                  | 
  | System.Threading.Tasks.Extensions                   | 4.5.4   | MIT          | [LINK](https://github.com/dotnet/corefx/blob/master/LICENSE.TXT)        | 
  | System.ValueTuple                                   | 4.5.0   | MIT          | [LINK](https://github.com/dotnet/corefx/blob/master/LICENSE.TXT)        | 
+
 
 ## Additional Notes
 
