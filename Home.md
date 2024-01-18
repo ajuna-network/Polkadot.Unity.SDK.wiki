@@ -27,7 +27,6 @@ Dive into the world of blockchain gaming and applications in Unity with our [Get
 - [Feature Overview](Feature-Overview)
 - [Script Reference](Script-Reference)
 - [Demo Projects](Demo-Projects)
-- [Troubleshooting](Troubleshooting)
 - [Support and Contact](Support-and-Contact)
 - [Additional Information](Additional-Information)
 
