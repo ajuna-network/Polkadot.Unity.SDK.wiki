@@ -230,7 +230,10 @@ or
 
 another way to create and send the previous transaction is by building it as `EnumRuntimeCall` and then wrapping it in a `UtilityCalls` pallet transaction, this not only allows you to handle Batch calls in one transaction, but it's also the way how you execute a `SudoCalls` pallet extrinsic.
 
+This needs a little bit more preparation, as we need first as mentioned build the 
+
 ```csharp  
+
     public interface ICall
     {
         EnumRuntimeCall ToCall();
@@ -260,3 +263,50 @@ another way to create and send the previous transaction is by building it as `En
     }
 
 ```
+
+and then we can simply use a similar wrapper to the first example to execute `BalancesTransferKeepAlive`
+
+```csharp  
+
+        var enumRuntimeCall = PalletBalances.BalancesTransferKeepAlive(target, amount);
+        _ = await BatchAllAsync(new List() { enumRuntimeCall }, concurrentTasks, token);
+
+        public async Task<string> BatchAllAsync(List<EnumRuntimeCall> callList, int concurrentTasks, CancellationToken token)
+        {
+            var extrinsicType = "UtilityCalls.BatchAll";
+
+            if (!IsConnected || Account == null || callList == null || callList.Count == 0)
+            {
+                return null;
+            }
+
+            var calls = new BaseVec<EnumRuntimeCall>();
+            calls.Create(callList.ToArray());
+
+            var extrinsic = UtilityCalls.BatchAll(calls);
+
+            return await GenericExtrinsicAsync(Account, extrinsicType, extrinsic, concurrentTasks, token);
+        }
+```
+
+and similar to this we would execute such an `EnumRuntimeCall` as `Sudo`.
+
+```csharp  
+
+        public async Task<string> SudoAsync(Account sudoAccount, EnumRuntimeCall call, int concurrentTasks, CancellationToken token)
+        {
+            var extrinsicType = "Sudo.Sudo";
+
+            if (!IsConnected || sudoAccount == null || call == null)
+            {
+                return null;
+            }
+
+            var extrinsic = SudoCalls.Sudo(call);
+
+            return await GenericExtrinsicAsync(sudoAccount, extrinsicType, extrinsic, concurrentTasks, token);
+        }
+
+```
+
+Creating such custom wrappers can greatly enhance the Unity Developers' experience that works on your project, and also facilitates the ability to create a proper set of Unit Test in a decoupled C# project allowing you to test, the whole integration on any changes and 
