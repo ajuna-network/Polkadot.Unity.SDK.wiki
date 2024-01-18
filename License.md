@@ -49,7 +49,7 @@ This file provides licensing information about third-party software components u
 
 Below is a list of third-party components included in this asset. For detailed licensing information, please refer to the provided links.
 
-For the Microsoft components in this project the MS-EULA is applied [Microsoft Software License Terms](http://go.microsoft.com/fwlink/?LinkId=329770). All other components are listed in the following list below.  
+For the Microsoft components in this project the MS-EULA is applied [Microsoft Software License Terms](http://go.microsoft.com/fwlink/?LinkId=329770). All other components are listed below.  
 
 | Reference                                         | Version | License Type | License                                                                |
 |---------------------------------------------------|---------|--------------|------------------------------------------------------------------------|
