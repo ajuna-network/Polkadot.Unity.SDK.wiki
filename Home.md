@@ -24,11 +24,12 @@ Dive into the world of blockchain gaming and applications in Unity with our [Get
 
 ## Explore More
 - [Why Polkadot SDK for Unity?](Why-Polkadot-SDK-for-Unity)
+- [Architecture](System-Architecture-Overview)
 - [Feature Overview](Feature-Overview)
-- [Script Reference](Script-Reference)
+- [First Steps](First-Steps)
+- [Setup Environment](Environment)
 - [Demo Projects](Demo-Projects)
 - [Support and Contact](Support-and-Contact)
-- [Additional Information](Additional-Information)
 
 ## Contributions
 We welcome contributions and suggestions to improve the SDK. Join us in shaping the future of blockchain gaming and applications in Unity.
