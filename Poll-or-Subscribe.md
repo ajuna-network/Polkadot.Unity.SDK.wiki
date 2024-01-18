@@ -1,6 +1,7 @@
 The `Substrate .NET API` Stack currently supports the following architectures.
 
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/fe8723a7-5f9e-474e-909b-a96866415925)
+Note: There is an outdated Demos repository, showing all kinds of possibilities to get storage, with the SDK, please only use it as an indication. [old demos](https://github.com/ajuna-network/Ajuna.SDK.Demos/blob/master/README.md).
 
 ### Polling
 Polling is a method where the game client regularly requests data updates from the server to maintain storage consistency. In the context of the `Substrate .NET API` Stack, polling is often preferred for major game or app development due to its simplicity and reliability. It allows for a more controlled and predictable update mechanism, reducing the risk of inconsistencies in game state. Polling can be easily managed by a dedicated manager within the game architecture, ensuring the game remains in sync with on-chain storage without tightly coupling game logic to storage events.
