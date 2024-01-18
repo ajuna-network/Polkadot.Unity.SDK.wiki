@@ -57,13 +57,13 @@ The SDK was initially developed, when Unity 2019 was active, and it still builds
 ## Troubleshooting
 
 ### My APK build doesn't connect to the node, but the development APK works?
-Make sure that you allow Internet Connection, as this feature needs to be set to Required, _Player -> Other Settings -> Configuration -> Internet Access_
+Make sure that you allow `Internet Access`, as this feature needs to be set to `Required`, _Player -> Other Settings -> Configuration -> Internet Access_
 
 ### How do I report a bug or suggest a feature?
-[Explain the process for reporting bugs or suggesting features, possibly with a link to the issue tracker or a contact form.]
+Check the [Support and Contact](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Support-and-Contact) page.
 
-### Where can I find the documentation for [Your Project Name]?
-[Provide a link or directions to where the documentation can be found.]
+### Where can I find the documentation for Polakdot SDK for Unity?
+Here! [Wiki](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki).
 
 ---
 
