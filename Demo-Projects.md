@@ -13,5 +13,6 @@ Aimed at simplifying the onboarding process for new users, this demo showcases u
 ## Demo Game - Hexalem
 Developed for the Polkadot Winter Hackathon 2023, Hexalem is an on-chain multiplayer game that highlights the potential of web3 gaming, integrating blockchain technology into the gaming experience.
    
-![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/c2c05a9a-1f88-401d-864b-4ba4f2a57211)
+[![HEXALEM@Winter Polkadot Hackathon 2023](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/292d8d13-0955-48e0-ad4e-4ba8eabbe34d)](https://youtu.be/_6uUkeI99yQ?t=7543)
+*Video: Präsentation of Hexalem 14.01.2024, Finals of the Polkadot Winter Hackathon 2023*
 
