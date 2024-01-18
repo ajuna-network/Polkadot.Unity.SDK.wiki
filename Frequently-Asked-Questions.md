@@ -69,11 +69,11 @@ Here! [Wiki](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki).
 
 ## Additional Information
 
-### Where can I stay updated about [Your Project Name]'s developments?
-[Mention any newsletters, social media channels, or community forums where updates are regularly posted.]
+### Where can I stay updated about Polkadot SDK for Unity's developments?
+Since this is a fully open-source project, best is to check the repository, and the ongoing PRs and Issues.
 
-### Are there any community guidelines for [Your Project Name]?
-[Link to the community guidelines or briefly describe them here.]
+### Are there any community guidelines for Polkadot SDK for Unity?
+Stay friendly and constructive, and check out the [Contribution Guidelines](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Contribution-Guidelines).
 
 ---
 
