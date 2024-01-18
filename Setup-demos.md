@@ -3,6 +3,7 @@
 This page provides detailed instructions on how to set up the environment for various demos included in the Polkadot SDK for Unity. Each demo has specific setup requirements which are outlined below.
 
 ## Demo Explorer
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/08d6e29b-f2af-4f25-9f63-1d3183896831)
 
 ### Overview
 The Demo Explorer allows users to connect to and interact with Polkadot and Kusama networks. It's designed to give a hands-on experience with blockchain functionalities without the need for extensive setup.
@@ -15,6 +16,7 @@ The Demo Explorer allows users to connect to and interact with Polkadot and Kusa
     2. **Demo Game Blockchain Setup:** If you have already set up the environment for the Demo Game (which includes a local blockchain), you can use this setup as well.
 
 ## Demo Wallet
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/1a5b3e12-5850-4802-b88a-2a7884996df7)
 
 ### Overview
 The Demo Wallet demonstrates the process of wallet creation and the storage of encrypted wallet files.
