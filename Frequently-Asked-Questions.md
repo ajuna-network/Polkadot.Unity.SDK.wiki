@@ -46,8 +46,11 @@ To be defined. For now, there are no limiting requirements, except to have eithe
 ### How do I install Polkadot SDK for Unity?
 The official Polkadot SDK for Unity is a verified solution in the Unity Asset Store, Link.
 
-### I'm encountering [a common issue] when using [Your Project Name]. What can I do?
-[Provide a solution or a workaround for a common issue that users encounter.]
+### How do I update the SDK to a new version?
+Make sure you read through the change logs, if there are breaking changes, they will be listed there including the workaround solutions. Major changes will have an in-detail description of the new features and new behaviors.
+
+### I'm using an older Unity Version, can I use the SDK?
+The SDK was initially developed, when Unity 2019 was active, and it still builds the artifacts in NETStandard2.0, the SDK doesn't support older versions out of the box. But by creating the Libraries for your [.NET profile](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki/Checking-Dependencies#core-dependencies), you should be able to integrate it.
 
 ---
 
