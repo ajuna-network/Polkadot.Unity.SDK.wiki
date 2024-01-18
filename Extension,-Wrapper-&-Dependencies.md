@@ -167,11 +167,11 @@ replacing the referenced extension with your specific blockchain extension and t
 
 ## Custom Integration/Wrapper
 
-To create your Wrapper for your specific blockchain best is to copy the Hexalem integration/wrapper or another wrapper, and adapt it to the new namespace of your extension `Substrate.xyz.NET.NetApiExt` and start from there.
+To create a custom wrapper for a specific blockchain, it's recommended to start by copying the Hexalem integration/wrapper or another similar wrapper. Then, adapt it to the new namespace of your extension, `Substrate.xyz.NET.NetApiExt`, and proceed from there.
 
-### Custom storage wrapping
+### Custom Storage Wrapping
 
-Taking up the example which was previously explained in detail, which is the Account, we take the Account, and transform it into the required `AccountId32` the substrate-wrapped C# type, to access `SystemStorage.Account`.
+Consider the Account example previously detailed. To transform an Account into the required `AccountId32` (the substrate-wrapped C# type), you access `SystemStorage.Account` as follows:
 
 ```csharp  
         public async Task<AccountInfoSharp> GetAccountAsync(Account key, CancellationToken token)
@@ -202,8 +202,9 @@ Taking up the example which was previously explained in detail, which is the Acc
         }
 ```
 
-### Custom call wrapping
-As an example, you can create a `TransferKeepAliveAsync` call wrapping, that facilitates the substrate-wrapped types to c# native types, `BigInteger` instead of `BaseCom<U128>`.
+### Custom Call Wrapping
+
+To illustrate, you can create a `TransferKeepAliveAsync` call wrapper that converts substrate-wrapped types to C# native types, like `BigInteger` instead of `BaseCom<U128>`.
 
 ```csharp        
         public async Task<string> TransferKeepAliveAsync(Account account, AccountId32 dest, BigInteger value, int concurrentTasks, CancellationToken token)
@@ -226,11 +227,10 @@ As an example, you can create a `TransferKeepAliveAsync` call wrapping, that fac
             return await GenericExtrinsicAsync(account, extrinsicType, extrinsic, concurrentTasks, token);
         }
 ```
-or
 
-another way to create and send the previous transaction is by building it as `EnumRuntimeCall` and then wrapping it in a `UtilityCalls` pallet transaction, this not only allows you to handle Batch calls in one transaction, but it's also the way how you execute a `SudoCalls` pallet extrinsic.
+Alternatively, you can build and send the transaction as an `EnumRuntimeCall` and wrap it in a `UtilityCalls` pallet transaction. This approach allows for handling Batch calls in a single transaction and executing a `SudoCalls` pallet extrinsic.
 
-This needs a little bit more preparation, as we need first as mentioned build the 
+First, construct the `EnumRuntimeCall` as follows:
 
 ```csharp  
 
@@ -264,7 +264,7 @@ This needs a little bit more preparation, as we need first as mentioned build th
 
 ```
 
-and then we can simply use a similar wrapper to the first example to execute `BalancesTransferKeepAlive`
+Then, execute `BalancesTransferKeepAlive` using a similar wrapper to the first example:
 
 ```csharp  
 
@@ -289,7 +289,7 @@ and then we can simply use a similar wrapper to the first example to execute `Ba
         }
 ```
 
-and similar to this we would execute such an `EnumRuntimeCall` as `Sudo`.
+Executing an `EnumRuntimeCall` as `Sudo` involves:
 
 ```csharp  
 
@@ -306,7 +306,6 @@ and similar to this we would execute such an `EnumRuntimeCall` as `Sudo`.
 
             return await GenericExtrinsicAsync(sudoAccount, extrinsicType, extrinsic, concurrentTasks, token);
         }
-
 ```
 
-Creating such custom wrappers can greatly enhance the Unity Developers' experience that works on your project, and also facilitates the ability to create a proper set of Unit Test in a decoupled C# project allowing you to test, the whole integration on any changes and 
+Creating custom wrappers not only enhances the experience for Unity Developers working on your project but also facilitates the creation of a robust set of unit tests in a decoupled C# project. This allows for comprehensive testing of all integrations upon any changes.
