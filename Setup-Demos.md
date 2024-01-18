@@ -25,9 +25,10 @@ The Demo Wallet demonstrates the process of wallet creation and the storage of e
 - **No Additional Setup Required:** This demo is designed to run independently without the need for a local blockchain or any other specific environment setup. It focuses on the user experience of wallet creation and management within the application.
 
 ## Demo Game- Hexalem
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/c2c05a9a-1f88-401d-864b-4ba4f2a57211)
 
 ### Overview
-![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/c2c05a9a-1f88-401d-864b-4ba4f2a57211)
+The Demo Game demonstrates a fully on-chain multiplayer mobile strategy game, ready to hack and explore.
 
 ### Setup Requirements
 For the Demo Game, you have a couple of options to set up the necessary environment:
