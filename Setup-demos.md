@@ -22,9 +22,9 @@ The Demo Wallet demonstrates the process of wallet creation and the storage of e
 ### Setup Requirements
 - **No Additional Setup Required:** This demo is designed to run independently without the need for a local blockchain or any other specific environment setup. It focuses on the user experience of wallet creation and management within the application.
 
-## Demo Game
+## Demo Game (Hexalem: Polkadot Winter Hackathon 2023 Award Winner)
 
-Hexalem is the 1st Price Award winner of the Polkadot Winter Hackathon 2023, presenting a fully on-chain multiplayer strategy game running on Substrate the project, is part of the Demos in the Polkadot SDK for Unity, and is considered to be looked at a showcase, how an integration on mobile game can look like.
+Hexalem has achieved a remarkable milestone by securing the 1st Prize at the Polkadot Winter Hackathon 2023. This project showcases a fully on-chain multiplayer strategy game, setting a new standard in the realm of blockchain mobile gaming.
 
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/bdc8abe9-22ce-4e8f-b862-f32eb4d16aee)
 
