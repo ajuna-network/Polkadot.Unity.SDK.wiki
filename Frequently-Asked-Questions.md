@@ -56,8 +56,8 @@ The SDK was initially developed, when Unity 2019 was active, and it still builds
 
 ## Troubleshooting
 
-### [Your Project Name] isn’t working as expected. Where can I find help?
-[Direct users to where they can find help, such as community forums, a support email, or an issue tracker.]
+### My APK build doesn't connect to the node, but the development APK works?
+Make sure that you allow Internet Connection, as this feature needs to be set to Required, _Player -> Other Settings -> Configuration -> Internet Access_
 
 ### How do I report a bug or suggest a feature?
 [Explain the process for reporting bugs or suggesting features, possibly with a link to the issue tracker or a contact form.]
