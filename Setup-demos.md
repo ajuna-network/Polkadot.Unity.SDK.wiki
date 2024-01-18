@@ -24,11 +24,10 @@ The Demo Wallet demonstrates the process of wallet creation and the storage of e
 ### Setup Requirements
 - **No Additional Setup Required:** This demo is designed to run independently without the need for a local blockchain or any other specific environment setup. It focuses on the user experience of wallet creation and management within the application.
 
-## Demo Game (Hexalem: Polkadot Winter Hackathon 2023 Award Winner)
+## Demo Game- Hexalem
 
 ### Overview
-Hexalem has achieved a remarkable milestone by securing the 1st Prize at the Polkadot Winter Hackathon 2023. This project showcases a fully on-chain multiplayer strategy game, setting a new standard in the realm of blockchain mobile gaming.
-![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/bdc8abe9-22ce-4e8f-b862-f32eb4d16aee)
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/c2c05a9a-1f88-401d-864b-4ba4f2a57211)
 
 ### Setup Requirements
 For the Demo Game, you have a couple of options to set up the necessary environment:
