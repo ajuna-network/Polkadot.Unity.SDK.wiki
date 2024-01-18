@@ -2,10 +2,10 @@ The Substrate .NET API Stack currently supports the following architectures.
 
 ![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/fe8723a7-5f9e-474e-909b-a96866415925)
 
-### Polling in Game Development
+### Polling
 Polling is a method where the game client regularly requests data updates from the server to maintain storage consistency. In the context of the Substrate .NET API Stack, polling is often preferred for major game or app development due to its simplicity and reliability. It allows for a more controlled and predictable update mechanism, reducing the risk of inconsistencies in game state. Polling can be easily managed by a dedicated manager within the game architecture, ensuring the game remains in sync with on-chain storage without tightly coupling game logic to storage events.
 
-### Subscribing in Game Development
+### Subscribing
 Subscribing involves setting up listeners that automatically receive updates when specific changes occur in the storage. This method is more event-driven and can lead to tighter coupling between game events and storage states. While it can get complicated when subscribing to various storage changes, certain subscriptions, like transaction state updates or account balance changes, are crucial for real-time player feedback and game dynamics. Subscriptions can provide immediate updates, enhancing the player's experience by reflecting real-time changes in the game world.
 
 ### Comparing Polling and Subscribing
