@@ -34,7 +34,6 @@
 
 #### Support, Help & Contribution
 - [Support and Contact](Support-and-Contact)
-- [Troubleshooting](Troubleshooting)
 - [Contribution Guidelines](Contribution-Guidelines)
 
 #### Additional Information
