@@ -227,3 +227,36 @@ As an example, you can create a `TransferKeepAliveAsync` call wrapping, that fac
         }
 ```
 or
+
+another way to create and send the previous transaction is by building it as `EnumRuntimeCall` and then wrapping it in a `UtilityCalls` pallet transaction, this not only allows you to handle Batch calls in one transaction, but it's also the way how you execute a `SudoCalls` pallet extrinsic.
+
+```csharp  
+    public interface ICall
+    {
+        EnumRuntimeCall ToCall();
+    }
+
+    public static class PalletBalances
+    {
+        public static EnumRuntimeCall BalancesTransferKeepAlive(AccountId32 target, BigInteger amount)
+        {
+            var baseU128 = new BaseCom<U128>();
+            baseU128.Create(amount);
+
+            var multiAddress = new EnumMultiAddress();
+            multiAddress.Create(MultiAddress.Id, target);
+
+            var baseTubleParams = new BaseTuple<EnumMultiAddress, BaseCom<U128>>();
+            baseTubleParams.Create(multiAddress, baseU128);
+
+            var enumPalletCall = new Hexalem.NET.NetApiExt.Generated.Model.pallet_balances.pallet.EnumCall();
+            enumPalletCall.Create(Hexalem.NET.NetApiExt.Generated.Model.pallet_balances.pallet.Call.transfer_keep_alive, baseTubleParams);
+
+            var enumCall = new EnumRuntimeCall();
+            enumCall.Create(RuntimeCall.Balances, enumPalletCall);
+
+            return enumCall;
+        }
+    }
+
+```
