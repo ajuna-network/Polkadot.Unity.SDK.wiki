@@ -25,7 +25,9 @@ The Demo Wallet demonstrates the process of wallet creation and the storage of e
 ## Demo Game
 
 ### Overview
-[Include a brief description of the Demo Game, highlighting its key features and what users can expect to learn or experience through it.]
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/292d8d13-0955-48e0-ad4e-4ba8eabbe34d)
+
+[![HEXALEM@Winter Polkadot Hackathon 2023](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/292d8d13-0955-48e0-ad4e-4ba8eabbe34d)](https://youtu.be/_6uUkeI99yQ?t=7543)
 
 ### Setup Requirements
 For the Demo Game, you have a couple of options to set up the necessary environment:
