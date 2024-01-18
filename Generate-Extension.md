@@ -28,7 +28,7 @@ dotnet new substrate \
 
 
 which generates a new solution and a couple of .NET projects in your project directory. 
-(A description for all command parameters can be found [here](https://github.com/SubstrateGaming/Substrate.NET.Toolchain/Tools/Substrate.DotNet.Template/README.md))
+(A description for all command parameters can be found [here](https://github.com/SubstrateGaming/Substrate.NET.Toolchain/blob/main/Tools/Substrate.DotNet.Template/README.md))
     
 
 ```txt
