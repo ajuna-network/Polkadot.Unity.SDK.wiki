@@ -30,8 +30,8 @@ Hexalem is the 1st Price Award winner of the Polkadot Winter Hackathon 2023, pre
 
 ### Overview
 
-Präsentation of Hexalem 14.01.2024, Finals of the Polkadot Winter Hackathon 2023
 [![HEXALEM@Winter Polkadot Hackathon 2023](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/292d8d13-0955-48e0-ad4e-4ba8eabbe34d)](https://youtu.be/_6uUkeI99yQ?t=7543)
+*Video: Präsentation of Hexalem 14.01.2024, Finals of the Polkadot Winter Hackathon 2023*
 
 ### Setup Requirements
 For the Demo Game, you have a couple of options to set up the necessary environment:
