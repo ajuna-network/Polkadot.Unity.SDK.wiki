@@ -19,6 +19,9 @@ The Demo Explorer allows users to connect to and interact with Polkadot and Kusa
 ### Overview
 The Demo Wallet demonstrates the process of wallet creation and the storage of encrypted wallet files.
 
+![image](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/assets/17710198/bdc8abe9-22ce-4e8f-b862-f32eb4d16aee)
+
+
 ### Setup Requirements
 - **No Additional Setup Required:** This demo is designed to run independently without the need for a local blockchain or any other specific environment setup. It focuses on the user experience of wallet creation and management within the application.
 
