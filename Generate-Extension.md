@@ -13,7 +13,7 @@ Using a terminal of your choice, create a new directory for your project and exe
 
 create a new solution
 ```sh
-dotnet new son
+dotnet new sln
 dotnet new substrate \
    --sdk_version x.y.z \
    --rest_service PROJECTNAME.RestService \
