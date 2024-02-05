@@ -65,6 +65,13 @@ Check the [Support and Contact](https://github.com/SubstrateGaming/Polkadot.Unit
 ### Where can I find the documentation for Polakdot SDK for Unity?
 Here! [Wiki](https://github.com/SubstrateGaming/Polkadot.Unity.SDK/wiki).
 
+### How to add Newtonsoft Json DLL, for the unity library?
+The package includes its own copy of Newtonsoft Json DLL, which is commonly used by multiple Asset Store and Unity registry packages. To avoid clashing, it is recommended to include Newtonsoft Json as a package dependency:
+1. Open the Package Manager window
+2. Click on the + button on the top left and select 'Add package by name'
+3. Enter 'com.unity.nuget.newtonsoft-json'
+4. When exporting/uploading Polkadot SDK using the Asset Store Publishing Tools, select this package as a dependency and it will be included with the exported .unitypackage
+
 ---
 
 ## Additional Information
